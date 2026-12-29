@@ -1,0 +1,286 @@
+[
+  {
+    "t": "O caminho de casa",
+    "a": "Yaa Gyasi",
+    "isbn": "9788532530592",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Novo",
+        "cents": 3990,
+        "url": "https://www.estantevirtual.com.br/livro/o-caminho-de-casa-07J-4913-000-BK"
+      },
+      {
+        "type": "Loja",
+        "cents": 4990,
+        "url": "https://www.escariz.com.br/o-caminho-de-casa"
+      }
+    ],
+    "hook": "Duas linhagens separadas por uma porta",
+    "synopsis": "Na Costa do Ouro do século XVIII, Effia vai morar no castelo de Cape Coast com um oficial britânico. Nos calabouços do mesmo edifício, Esi aguarda o embarque forçado para a América. As duas são meias-irmãs e desconhecem o parentesco. O romance acompanha seus descendentes dos dois lados do Atlântico.",
+    "why": "O parentesco com Herdeiras do mar está na crueldade de duas mulheres tão próximas ocuparem lados opostos de uma ruptura histórica. Já a pergunta que atravessa A metade perdida volta a cada geração. O que chega aos filhos quando os pais não podem contar de onde vieram? Repare nos objetos que atravessam a família. Às vezes eles guardam mais memória do que as pessoas.",
+    "pace": "Cada capítulo muda de protagonista. Isso dá velocidade à passagem dos séculos, mas exige se despedir cedo de personagens queridos. Vale usar a árvore genealógica."
+  },
+  {
+    "t": "Os nomes",
+    "a": "Florence Knapp",
+    "isbn": "9788501923608",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Usado",
+        "cents": 3000,
+        "url": "https://www.estantevirtual.com.br/livro/os-nomes-NVV-0946-000-BK"
+      },
+      {
+        "type": "Novo",
+        "cents": 4200,
+        "url": "https://www.estantevirtual.com.br/livro/os-nomes-NVV-0946-000-BK"
+      },
+      {
+        "type": "À vista",
+        "cents": 6683,
+        "url": "https://www.acapel.com.br/livro-os-nomes-78480-9788501923608"
+      }
+    ],
+    "hook": "Três futuros para um único menino",
+    "synopsis": "Em 1987, Cora sai para registrar o filho recém-nascido. O marido quer transmitir seu próprio nome, a filha sugere outro e Cora tem uma terceira ideia. O livro acompanha as consequências das três escolhas, voltando à família em intervalos de sete anos.",
+    "why": "Em A metade perdida, a distância entre as irmãs permite enxergar como o ambiente muda a identidade. Aqui o ponto de partida é uma mesma família. Uma cena aparentemente banal ganha outro sentido quando reaparece sob condições diferentes. Para quem costuma adivinhar finais, a graça é testar uma previsão nas três versões e perceber qual detalhe passou despercebido.",
+    "pace": "Alternância rápida, com referências à violência doméstica. Observe também como a trajetória da filha muda em cada versão."
+  },
+  {
+    "t": "Dois irmãos",
+    "a": "Milton Hatoum",
+    "isbn": "9786559211388",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Loja",
+        "cents": 8000,
+        "url": "https://www.yabooks.com.br/Produto/69bd6734644a266e5b75f061"
+      },
+      {
+        "type": "Loja",
+        "cents": 8990,
+        "url": "https://www.livrariadatarde.com.br/produto/dois-irmaos-nova-edicao-hatoum-milton.html"
+      }
+    ],
+    "hook": "O filho que escuta a história dos outros",
+    "synopsis": "Depois de anos no Líbano, Yaqub volta a Manaus. A distância não apagou a rivalidade com o gêmeo Omar. Nael, filho de Domingas, que trabalha na casa, recompõe a história da família para descobrir qual dos irmãos pode ser seu pai. Enquanto ele escuta, a cidade à sua volta se transforma.",
+    "why": "Há uma afinidade com A ilha das árvores perdidas na maneira como a história de um lugar interfere nas relações mais íntimas. E há uma investigação de paternidade que muda de natureza conforme Nael descobre quem podia falar naquela casa. A pista mais reveladora costuma estar em quem ficou fora da versão oficial.",
+    "pace": "É a aposta mais lenta do trio. Se o ritmo de Shuggie Bain pesou, leia quando estiver disposto a acompanhar lembranças fora de ordem."
+  },
+  {
+    "t": "O homem de giz",
+    "a": "C. J. Tudor",
+    "isbn": "9788551009772",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Usado",
+        "cents": 2980,
+        "url": "https://www.estantevirtual.com.br/livro/o-homem-de-giz-COJ-2794-000-BK?page=1"
+      },
+      {
+        "type": "Loja",
+        "cents": 5990,
+        "url": "https://www.livrariadomquixote.com.br/produtos/homem-de-giz-cj-tudor/"
+      },
+      {
+        "type": "Loja",
+        "cents": 6291,
+        "url": "https://grupoliteratta.com.br/livro/homem-de-giz-o-brochura-c-j-tudor-9788551009772"
+      }
+    ],
+    "hook": "Uma mensagem que só os amigos entendem",
+    "synopsis": "Em 1986, Eddie e seus amigos usam desenhos de giz para combinar encontros na pequena cidade inglesa onde moram. Um dia os sinais os levam até um corpo. Trinta anos depois, um envelope faz Eddie se perguntar quem ainda conhece aquele código.",
+    "why": "A alternância de épocas oferece o prazer de reconstruir um caso, como em O enigma do quarto 622. A diferença está na escala íntima do segredo. Cada lembrança infantil pode ser confrontada com o comportamento do adulto que a conta. Vale desconfiar especialmente das cenas em que Eddie parece mais seguro de si.",
+    "pace": "Capítulos de suspense e algumas imagens fortes. A atmosfera é mais sombria que a de Dicker."
+  },
+  {
+    "t": "A ilha das mulheres do mar",
+    "a": "Lisa See",
+    "isbn": "9786560021563",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Impresso",
+        "cents": 7980,
+        "url": "https://abclivro.com.br/ilha-mulheres-mar-see"
+      },
+      {
+        "type": "E-book",
+        "cents": 3857,
+        "url": "https://ebooks.grupoautentica.com.br/library/publication/a-ilha-das-mulheres-do-mar"
+      }
+    ],
+    "hook": "Duas mergulhadoras e uma amizade em risco",
+    "synopsis": "Em Jeju, Mi-ja e Young-sook aprendem a mergulhar sem equipamentos com um grupo de mulheres que sustenta suas famílias com o que retira do mar. As origens das meninas as colocam em posições diferentes durante a ocupação japonesa. A disputa política na ilha atravessa a amizade das duas.",
+    "why": "É a ligação mais direta com Herdeiras do mar. Voltam as mergulhadoras haenyeo e a história coreana, agora pelo ângulo de uma amizade que precisa sobreviver a uma decisão difícil de perdoar. Acompanhar quem ensina a mergulhar, quem cuida dos filhos e quem pode escolher partir abre uma leitura nova daquele mundo.",
+    "pace": "Saga de décadas. Há violência de guerra e perdas familiares. A rotina das mergulhadoras ocupa bastante espaço no início."
+  },
+  {
+    "t": "Tudo o que nunca contei",
+    "a": "Celeste Ng",
+    "isbn": "9788580579741",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Usado",
+        "cents": 2000,
+        "url": "https://www.estantevirtual.com.br/livro/tudo-o-que-nunca-contei-0PD-8667-000-BK"
+      }
+    ],
+    "hook": "Quem conhecia a filha predileta?",
+    "synopsis": "Em Ohio, em 1977, Lydia Lee falta ao café da manhã. Quando seu corpo é encontrado num lago, pais e irmãos começam a recompor os últimos dias da adolescente. Cada um acreditava entender o que ela queria para o futuro. As respostas se contradizem.",
+    "why": "A questão racial de A metade perdida encontra aqui a intimidade de um suspense doméstico. O que prende é perceber quando o sonho de um dos pais passou a valer como uma promessa da filha. O livro entrega a morte na abertura e ainda assim preserva a surpresa mais dolorosa, a distância entre a Lydia imaginada e a que existiu.",
+    "pace": "Romance compacto. A investigação avança pelas relações familiares, com luto e discriminação racial."
+  },
+  {
+    "t": "O som do rugido da onça",
+    "a": "Micheliny Verunschk",
+    "isbn": "9786559210213",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Usado",
+        "cents": 3000,
+        "url": "https://www.estantevirtual.com.br/livro/o-som-do-rugido-da-onca--vencedor-jabuti-2022-01C-4848-000-BK"
+      },
+      {
+        "type": "Novo",
+        "cents": 4400,
+        "url": "https://www.estantevirtual.com.br/livro/o-som-do-rugido-da-onca--vencedor-jabuti-2022-01C-4848-000-BK"
+      },
+      {
+        "type": "Loja",
+        "cents": 7790,
+        "url": "https://www.livrariamegafauna.com.br/produto/o-som-do-rugido-da-onca-%E2%80%93-vencedor-jabuti-2022-287915"
+      }
+    ],
+    "hook": "O que ficou fora do retrato",
+    "synopsis": "No século XIX, duas crianças indígenas são levadas do Brasil para a Europa por naturalistas alemães. A história de Iñe-e, menina do povo Miranha, cruza a de Josefa, uma mulher que muitos anos depois se detém diante de uma imagem numa exposição.",
+    "why": "Se a figueira de A ilha das árvores perdidas ampliou sua ideia de quem pode contar uma história, aqui vale ouvir a presença da floresta e das outras espécies. A autora enfrenta uma dificuldade concreta. Como devolver uma infância a alguém de quem os documentos preservaram sobretudo o olhar de quem a levou?",
+    "pace": "Breve e fragmentado, com mudanças de voz. A violência colonial pesa mesmo quando a linguagem é delicada."
+  },
+  {
+    "t": "A verdade sobre o caso Harry Quebert",
+    "a": "Joël Dicker",
+    "isbn": "9788580575118",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Usado",
+        "cents": 1500,
+        "url": "https://www.estantevirtual.com.br/livro/a-verdade-sobre-o-caso-harry-quebert-07A-5607-000-BK"
+      },
+      {
+        "type": "Novo",
+        "cents": 2990,
+        "url": "https://www.estantevirtual.com.br/livro/a-verdade-sobre-o-caso-harry-quebert-07A-5607-000-BK"
+      }
+    ],
+    "hook": "Um escritor investiga o próprio mentor",
+    "synopsis": "Marcus Goldman enfrenta um bloqueio criativo quando os restos de Nola Kellergan são encontrados na propriedade de seu mentor, Harry Quebert. Ela tinha quinze anos quando desapareceu. Para defender Harry, Marcus retorna à cidade e tenta descobrir o que aconteceu no verão de 1975.",
+    "why": "É uma aposta para prolongar o jogo de O enigma do quarto 622. Aqui o investigador também está pensando no livro que poderá escrever. Pergunte a cada pista quem ganha se ela entrar na versão publicada. Essa segunda camada torna divertido rever as próprias certezas mesmo depois de identificar um suspeito plausível.",
+    "pace": "Extenso, com capítulos que terminam em novas perguntas. Envolve a relação de um adulto com uma adolescente."
+  },
+  {
+    "t": "A amiga genial",
+    "a": "Elena Ferrante",
+    "isbn": "9788525060600",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Usado",
+        "cents": 2800,
+        "url": "https://www.estantevirtual.com.br/livro/a-amiga-genial-eleito-o-melhor-livro-do-seculo-xxi-pelo-nyt-000-0522-000-BK"
+      },
+      {
+        "type": "Novo",
+        "cents": 5993,
+        "url": "https://www.estantevirtual.com.br/livro/a-amiga-genial-eleito-o-melhor-livro-do-seculo-xxi-pelo-nyt-000-0522-000-BK"
+      },
+      {
+        "type": "Loja",
+        "cents": 7990,
+        "url": "https://abclivro.com.br/amiga-genial-ferrante"
+      }
+    ],
+    "hook": "Duas meninas disputam um futuro",
+    "synopsis": "Quando Lila desaparece, Elena decide registrar a história das duas desde a infância num bairro popular de Nápoles. As meninas dividem livros, rivalidades e ambições até que a possibilidade de continuar na escola começa a separar seus caminhos.",
+    "why": "O que em A metade perdida acontece com duas irmãs aparece aqui entre amigas que medem o próprio valor uma pela outra. Elena controla a narrativa, mas é a inteligência de Lila que frequentemente determina o que ela consegue enxergar. Essa mistura de admiração e inveja dá a cada pequena vitória um custo inesperado.",
+    "pace": "Primeiro de quatro volumes. Há muitos nomes no início e o fim deixa uma questão em aberto."
+  },
+  {
+    "t": "A natureza da mordida",
+    "a": "Carla Madeira",
+    "isbn": "9786555872231",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Usado",
+        "cents": 2990,
+        "url": "https://www.estantevirtual.com.br/livro/a-natureza-da-mordida-0A2-6621-000-BK"
+      },
+      {
+        "type": "Novo",
+        "cents": 3990,
+        "url": "https://www.estantevirtual.com.br/livro/a-natureza-da-mordida-0A2-6621-000-BK"
+      }
+    ],
+    "hook": "Duas estranhas e uma pergunta indiscreta",
+    "synopsis": "Numa livraria de livros usados, Olívia conhece Biá, uma psicanalista aposentada. Uma pergunta sobre a maior tristeza da vida abre uma amizade feita de encontros, cadernos e histórias que as duas hesitam em entregar por inteiro.",
+    "why": "Depois de Tudo é rio e Véspera, é uma chance de acompanhar Carla Madeira em outra forma de suspense. A cada conversa, muda a impressão sobre qual das duas mulheres está conduzindo a outra. A curiosidade atravessa a fronteira entre desejar conhecer alguém e se achar no direito de conhecer seu segredo.",
+    "pace": "Mais diálogo e reflexão do que ação. Funciona melhor quando o interesse está nas contradições das personagens."
+  },
+  {
+    "t": "Pequenos incêndios por toda parte",
+    "a": "Celeste Ng",
+    "isbn": "9788551003121",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Usado",
+        "cents": 1250,
+        "url": "https://www.estantevirtual.com.br/livro/pequenos-incendios-por-toda-parte-0A6-1808-000-BK"
+      },
+      {
+        "type": "Novo",
+        "cents": 2500,
+        "url": "https://www.estantevirtual.com.br/livro/pequenos-incendios-por-toda-parte-0A6-1808-000-BK"
+      }
+    ],
+    "hook": "Uma adoção divide duas famílias",
+    "synopsis": "Mia, fotógrafa itinerante, aluga uma casa dos Richardson em Shaker Heights. A filha dela, Pearl, se aproxima dos jovens da família. Uma disputa pela guarda de uma menina de origem chinesa põe as duas mães em campos opostos e faz antigas escolhas voltarem à superfície.",
+    "why": "Como em A metade perdida, identidade e pertencimento ganham consequências dentro de casa. O incêndio da abertura convida a procurar um culpado, mas a pergunta mais difícil é outra. Quem pode oferecer uma infância considerada boa e quem teve o poder de definir esse critério?",
+    "pace": "O começo apresenta as duas casas com calma. A tensão cresce quando os filhos começam a escolher outros modelos de família."
+  },
+  {
+    "t": "A pediatra",
+    "a": "Andréa del Fuego",
+    "isbn": "9786559213481",
+    "checked": "2026-12-29",
+    "prices": [
+      {
+        "type": "Usado",
+        "cents": 3980,
+        "url": "https://www.estantevirtual.com.br/livro/a-pediatra-09U-4491-000-BK"
+      },
+      {
+        "type": "Novo",
+        "cents": 4490,
+        "url": "https://www.estantevirtual.com.br/livro/a-pediatra-09U-4491-000-BK"
+      },
+      {
+        "type": "Loja",
+        "cents": 7990,
+        "url": "https://www.livrariadatarde.com.br/produto/a-pediatra-fuego-andrea-del.html"
+      }
+    ],
+    "hook": "Uma médica em quem confiar?",
+    "synopsis": "Cecília é pediatra, prefere manter distância das crianças e administra a vida em torno da própria conveniência. Quando a história de um menino que ajudou a trazer ao mundo volta a cruzar a sua, ela se envolve cada vez mais na rotina daquela família.",
+    "why": "Uma escolha para sair das sagas familiares sem perder a tensão psicológica. A narradora conta com tanta naturalidade o que faz que o leitor precisa recalibrar a própria reação a cada página. Para quem prefere finais difíceis de antecipar, o prazer aqui é descobrir até onde vai a lógica de Cecília.",
+    "pace": "Curto, ácido e desconfortável. O humor depende da distância entre a autoimagem da médica e o efeito das decisões dela."
+  }
+]
