@@ -13,33 +13,21 @@ export function parseBackup(input:string):Book[]{
  }
  return data.books
 }
-const db=new Promise<IDBDatabase>((ok,fail)=>{
+let db:Promise<IDBDatabase> | undefined
+function openDb(){return db??=new Promise<IDBDatabase>((ok,fail)=>{
  const open=indexedDB.open('margem-biblioteca',1)
  open.onupgradeneeded=()=>open.result.createObjectStore('books',{keyPath:'id'})
  open.onerror=()=>fail(open.error)
  open.onsuccess=()=>ok(open.result)
-})
+})}
 export async function read(){
- const d=await db
+ const d=await openDb()
  return new Promise<Book[]>((ok,fail)=>{
  const req=d.transaction('books').objectStore('books').getAll()
  req.onsuccess=()=>ok(req.result.sort((a,b)=>(a.position??Infinity)-(b.position??Infinity)))
  req.onerror=()=>fail(req.error)
  })
 }
-export async function write(books:Book[],replace=false){
- const d=await db
- return new Promise<void>((ok,fail)=>{
- const tx=d.transaction('books','readwrite'),store=tx.objectStore('books')
- tx.oncomplete=()=>ok()
- tx.onabort=()=>fail(tx.error)
- try{
- if(replace)store.clear()
- books.forEach((b,i)=>b.s==='Removido'?store.delete(b.id):store.put(replace?{...b,position:i}:b))
- }catch(e){tx.abort();fail(e)}
- })
-}
-
 export function serialize(books:Book[]){
  return JSON.stringify({format:'margem-v1',books:books.map(({id,t,a,s,n,source,img,date})=>({id,t,a,s,n,source,img:img||'',date}))},null,2)
 }

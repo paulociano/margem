@@ -1,27 +1,25 @@
 # Margem
 
-Biblioteca pessoal em português, com estante, busca, filtros, capas e curadoria. Funciona como um site estático sem conta no ChatGPT.
+[**Abrir a estante**](https://paulociano.github.io/margem/) · [JSON público](https://github.com/paulociano/margem/blob/acervo/estante.json) · [Histórico](https://github.com/paulociano/margem/commits/acervo/estante.json)
 
-## Uso
+O app é publicado pelo GitHub Pages na raiz de `main`. A fonte de dados é **estante.json na branch acervo**. Não mescle essa branch em main. Livros, links de capas, observações e alterações anteriores ficam públicos. Remover um livro da tela não apaga o histórico de commits.
 
-Abra [Margem](https://paulociano.github.io/margem/), selecione **Importar estante** e escolha o arquivo JSON privado do Margem. Também é possível começar adicionando livros. Em telas pequenas, o ícone de envio importa e o de download exporta.
+## Ler
 
-O acervo fica no IndexedDB deste navegador, no domínio da página. Outras páginas da mesma origem podem ter acesso ao armazenamento. Use um perfil de navegador privado seu, fora do modo anônimo. A biblioteca não é sincronizada entre dispositivos. Para trocar de dispositivo, exporte a versão mais recente e importe no destino. A importação substitui o acervo local após confirmação. Exporte antes de limpar dados do site.
+Abra o app em qualquer navegador conectado. A estante é buscada ao abrir, ao voltar à aba sem uma janela de edição aberta ou ao clicar em **Atualizar**. A cópia de contingência do GitHub pode demorar alguns minutos para refletir mudanças. **Exibir capas** é uma preferência local. Quando ativada, as imagens são solicitadas a servidores externos.
 
-Não publique o arquivo de backup no GitHub. A importação é processada no navegador. Capas adicionadas por URL são carregadas do endereço informado ao exibi-las.
+## Editar
+
+1. Na conta do GitHub com escrita no repositório, crie um [token de acesso refinado](https://github.com/settings/personal-access-tokens/new?name=Margem&target_name=paulociano&contents=write). Escolha uma validade curta e **Only select repositories**, selecionando apenas **paulociano/margem**. Em **Repository permissions**, conceda **Contents → Read and write**. O GitHub também concede a leitura de metadados.
+2. Abra o Margem no endereço oficial acima, selecione **Habilitar edição** e cole o token apenas no campo de autorização. Não o envie pelo chat nem o salve no código, nas observações ou no JSON. Essa permissão permite alterar os arquivos do repositório, incluindo o código. O app usa o token em memória até desconectar ou recarregar.
+3. Salve as alterações. O app confirma a gravação após o GitHub aceitar o commit. Em caso de conflito, preserve seu texto, atualize a estante e reaplique a mudança. Não há fila de gravação offline.
+
+## Biblioteca anterior
+
+Se houver dados da versão local no navegador, **Incluir no GitHub** oferece enviar registros novos e atualizações com data mais recente, após confirmação. Abra o app em cada navegador no qual você fez alterações antigas. Exclusões locais não removem itens do GitHub. Importar um JSON segue a mesma regra. Exportar baixa o acervo atual com links de capas.
+
+O formato é `{"format":"margem-v1","books":[]}`. Cada item tem identificador único `id`, título `t`, autoria `a`, estado `s` e endereço HTTPS da capa `img`. Os campos opcionais são `n` (observação), `source` (edição) e `date` (alteração em milissegundos desde a época Unix). O app usa a API Contents do GitHub e limita o arquivo a aproximadamente 1 MB.
 
 ## Desenvolvimento
 
-Use Node.js 22 e npm. Execute `npm install` e `npm run build` após editar app.tsx ou storage.ts. Versione também o app.js gerado. Para testar, rode `python3 -m http.server 8080 --bind 127.0.0.1` no diretório e abra http://127.0.0.1:8080/. O navegador mantém dados locais separados do site publicado.
-
-No GitHub Pages, a origem é a raiz da branch main. As dependências compiladas estão documentadas em THIRD-PARTY.txt.
-
-## JSON reutilizável
-
-Cada exportação inclui os registros atuais, inclusive novas adições. O campo `img` contém o endereço HTTPS da capa ou uma string vazia. Não há imagens embutidas. Para acrescentar uma capa, abra o livro, selecione Editar livro, cole o link direto e salve. Use Exportar para baixar o novo JSON. O arquivo baixado anteriormente não é sobrescrito automaticamente.
-
-```json
-{"format":"margem-v1","books":[{"id":"livro-1","t":"Título","a":"Autoria","s":"Quero ler","img":"","n":"Observação opcional"}]}
-```
-
-Os identificadores precisam ser únicos. Estados válidos para o campo `s` são Na estante, Quero ler, Lendo, Lido, Abandonei e Sugestão. Capas externas são opcionais. Com Exibir capas ligado, o navegador solicita as imagens aos servidores de origem, que podem registrar essas requisições. Links indisponíveis dão lugar a uma capa tipográfica.
+Use Node.js 22 e npm. Execute `npm install` e `npm run build`. Versione app.js e atualize o parâmetro de versão de index.html. Teste localmente com `python3 -m http.server 8080 --bind 127.0.0.1`. A configuração aponta para o acervo real. Use um repositório próprio para testar gravações. Licenças em THIRD-PARTY.txt.
