@@ -1,48 +1,42 @@
 import {parseBackup,serialize,type Book} from './storage'
-import {decode,encode,base64} from './codec'
+import {decode} from './codec'
 
 const endpoint='https://api.github.com/repos/paulociano/margem/contents/estante.json'
 const branch='acervo'
 export type Snapshot={books:Book[],sha:string}
-function failure(status:number){
- return new Error(status===401?'Token inválido ou expirado. Reconecte o GitHub.':
- status===403||status===429?'GitHub sem permissão ou limite de acesso atingido. Confira o token ou aguarde.':
- status===409||status===422?'O acervo mudou em outro dispositivo. Atualize a estante antes de tentar novamente.':
- status===404?'Estante indisponível. Verifique o acesso ao repositório.':'O GitHub não confirmou a operação. Atualize antes de tentar novamente.')
-}
-async function request(token:string,body?:object){
- const headers:Record<string,string>={Accept:'application/vnd.github+json'}
- if(token)headers.Authorization='Bearer '+token
- if(body)headers['Content-Type']='application/json'
- let response:Response
+export async function pull():Promise<Snapshot>{
  try{
- response=await fetch(endpoint+(body?'':'?ref='+branch),{headers,cache:'no-store',redirect:'error',credentials:'omit',method:body?'PUT':'GET',body:body?JSON.stringify(body):undefined,signal:AbortSignal.timeout(25000)})
- }catch{throw Error('Sem resposta do GitHub. Confira a conexão e atualize a estante.')}
- if(!response.ok)throw failure(response.status)
- return response.json()
+ const response=await fetch(endpoint+'?ref='+branch,{cache:'no-store',redirect:'error',credentials:'omit',signal:AbortSignal.timeout(15000)})
+ if(!response.ok)throw Error()
+ const data=await response.json()
+ if(data.sha&&data.content&&data.encoding==='base64')return {sha:data.sha,books:parseBackup(decode(data.content))}
+ }catch{}
+ const raw=await fetch('https://raw.githubusercontent.com/paulociano/margem/acervo/estante.json',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(18000)}).catch(()=>null)
+ if(!raw?.ok)throw Error('Sem resposta do GitHub. Confira a conexão e atualize a estante.')
+ return {books:parseBackup(await raw.text()),sha:'cached'}
 }
-export async function pull(token:string):Promise<Snapshot>{
- let data
- try{data=await request(token)}
- catch(e){
-  if(token)throw e
-  const raw=await fetch('https://raw.githubusercontent.com/paulociano/margem/acervo/estante.json',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(18000)}).catch(()=>null)
-  if(!raw?.ok)throw e
-  return {books:parseBackup(await raw.text()),sha:'cached'}
- }
- if(!data.sha||!data.content||data.encoding!=='base64')throw Error('Não foi possível carregar a estante completa.')
- return {sha:data.sha,books:parseBackup(decode(data.content))}
+export type Proposal={href:string,body:string,copy:boolean,changes:Book[],sha:string}
+export function proposal(snapshot:Snapshot,changes:Book[]):Proposal{
+ if(!snapshot.sha||snapshot.sha==='cached')throw Error('Essa cópia pode estar desatualizada. Clique em Atualizar antes de editar.')
+ if(changes.some(b=>b.cover&&!b.img))throw Error('Use links de capas no lugar das imagens incorporadas.')
+ if(!changes.length||changes.length>500)throw Error('Escolha de 1 a 500 alterações por vez.')
+ const clean=JSON.parse(serialize(changes)).books
+ const data=JSON.stringify({format:'margem-patch-v1',sha:snapshot.sha,changes:clean},null,2)
+ if(data.length>64000)throw Error('Divida esta importação em arquivos menores.')
+ const body='~~~json\n'+data+'\n~~~'
+ const title=changes.length===1?'[Margem] '+(changes[0].s==='Removido'?'Remover livro':'Salvar livro'):'[Margem] Importar '+changes.length+' livros'
+ const url=new URL('https://github.com/paulociano/margem/issues/new')
+ url.searchParams.set('title',title)
+ url.searchParams.set('body',body)
+ const copy=url.href.length>5500
+ if(copy)url.searchParams.delete('body')
+ return {href:url.href,body,copy,changes:clean,sha:snapshot.sha}
 }
-export async function publish(snapshot:Snapshot,books:Book[],token:string):Promise<Snapshot>{
- if(token&&token.length>10&&serialize(books).includes(token))throw Error('O token não pode ser publicado.')
- if(!token)throw Error('Autorize a edição no GitHub para salvar.')
- if(!snapshot.sha||snapshot.sha==='cached')throw Error('Atualize a estante antes de salvar.')
- if(books.some(b=>b.cover&&!b.img))throw Error('Há capas incorporadas sem link. Importe o JSON com links de imagens.')
- const content=base64(encode(serialize(books)))
- if(content.length>1330000)throw Error('A estante ultrapassou o limite desta versão. Use apenas links de capas.')
- const result=await request(token,{branch,sha:snapshot.sha,message:'Atualiza biblioteca do Margem',content})
- if(!result.content?.sha)throw Error('Atualize para conferir a alteração no GitHub.')
- return {books,sha:result.content.sha}
+export function applied(books:Book[],patch:Proposal){
+ return patch.changes.every(b=>{
+ const saved=books.find(v=>String(v.id)===String(b.id))
+ return b.s==='Removido'?!saved:!!saved&&saved.t===b.t&&saved.s===b.s&&saved.a===b.a&&(saved.img||'')===(b.img||'')&&(saved.n||'')===(b.n||'')&&(!b.date||b.date===saved.date)
+ })
 }
 export function mergeLocal(current:Book[],local:Book[]){
  const byId=new Map(current.map(b=>[String(b.id),b]))

@@ -2,11 +2,10 @@
 import {useEffect,useState,useRef} from 'react'
 import {Plus,Search,LayoutGrid,List,SlidersHorizontal,X,Check,BookOpen,Bookmark,ChevronDown,Trash2,Pencil,LibraryBig,Compass,Ellipsis,BookCheck} from 'lucide-react'
 import {createRoot} from 'react-dom/client'
-import {Download,Upload,RefreshCw,Cloud,LockKeyhole} from 'lucide-react'
+import {Download,Upload,RefreshCw,Cloud,ExternalLink} from 'lucide-react'
 import {type Book,states,read,parseBackup,serialize} from './storage'
-import {pull,publish,mergeLocal,type Snapshot} from './sync'
+import {pull,proposal,applied,mergeLocal,type Snapshot,type Proposal} from './sync'
 
-const tokenLink='https://github.com/settings/personal-access-tokens/new?name=Margem&target_name=paulociano&contents=write'
 const reason=(e:unknown)=>e instanceof Error&&e.message?e.message:'Erro na operação. Atualize e tente novamente.'
 const nav=['Estante','Curadoria'],head=['Minha estante','Curadoria']
 const tabs=['Todos','Quero ler','Lendo','Lidos','Abandonei']
@@ -27,20 +26,25 @@ export default function App(){
  const pick=useRef<HTMLInputElement>(null)
  const connection=useRef<HTMLDialogElement>(null)
  const current=useRef<Snapshot>({sha:'',books:[]})
- const token=useRef(''),pending=useRef(false)
- const [problem,report]=useState(''),[editor,enable]=useState(false),[localCount,count]=useState(0)
- const [connectionError,alertUser]=useState('')
- const [tokenInput,enterToken]=useState('')
+ const pending=useRef(false)
+ const [problem,report]=useState(''),[localCount,count]=useState(0)
+ const [draft,stage]=useState<Proposal|null>(null),[sent,track]=useState<Proposal|null>(null),[copied,mark]=useState(false)
+ const watching=useRef<Proposal|null>(null)
  function apply(data:Snapshot){current.current=data;set(data.books);init(true);report(data.sha==='cached'?'Exibindo uma cópia do GitHub que pode levar alguns minutos para atualizar.':'')}
- async function refresh(auth=token.current){
+ async function refresh(){
   if(pending.current)return
-  pending.current=true;wait(true);alertUser('')
+  pending.current=true;wait(true)
   try{
-   const data=await pull(auth)
-   apply(data);token.current=auth;enable(!!auth)
-   connection.current?.close();enterToken('');
+   const data=await pull()
+   apply(data)
+   const p=watching.current
+   if(p&&data.sha!==p.sha&&data.sha!=='cached'){
+    dismiss()
+    if(applied(data.books,p))say('Alteração confirmada no GitHub')
+    else report('O acervo mudou em outro dispositivo. Confira a estante antes de refazer a alteração.')
+   }
    read().then(previous=>count(mergeLocal(data.books,previous).changed)).catch(()=>{})
-  }catch(e){if(connection.current?.open)alertUser(reason(e));else report(reason(e))}
+  }catch(e){report(reason(e))}
   finally{wait(false);pending.current=false}
  }
  useEffect(()=>{
@@ -49,25 +53,32 @@ export default function App(){
  document.addEventListener('visibilitychange',resume)
  return()=>document.removeEventListener('visibilitychange',resume)
  },[])
- function logout(){
- if(pending.current)return
- token.current='';enterToken('');enable(false);alertUser('');connection.current?.close()
+ function dismiss(){watching.current=null;track(null)}
+ function prepare(changes:Book[]){
+ const patch=proposal(current.current,changes)
+ stage(patch);mark(false);connection.current?.showModal()
  }
- function connect(){alertUser('');connection.current?.showModal()}
- async function send(books:Book[]){
- if(pending.current)throw Error('Aguarde a sincronização.')
- pending.current=true;wait(true)
- try{apply(await publish(current.current,books,token.current))}
- finally{wait(false);pending.current=false}
+ function follow(patch:Proposal){
+ watching.current=patch;track(patch);connection.current?.close();dialog.current?.close()
  }
+ useEffect(()=>{
+ if(!sent)return
+ let attempts=0
+ const timer=setInterval(()=>{
+ if(document.hidden||dialog.current?.open||connection.current?.open||pending.current)return
+ refresh()
+ if(++attempts>=6)clearInterval(timer)
+ },10000)
+ return()=>clearInterval(timer)
+ },[sent])
  async function combine(data:Book[]){
  const merged=mergeLocal(current.current.books,data)
  if(!merged.changed){say('A estante já contém estes registros.');count(0);return}
- if(!confirm('Enviar '+merged.changed+' registros novos ou atualizados ao GitHub? '+'O conteúdo ficará público, inclusive as observações.'))return
- await send(merged.books);count(0);change(0);say('Estante atualizada no GitHub.')
+ prepare(merged.books.filter(b=>!current.current.books.includes(b)))
+
  }
  async function restore(file:File){
- if(!ready||busy||!editor)return
+ if(!ready||busy)return
  try{await combine(parseBackup(await file.text()))}catch(e){report(reason(e)||'Confira o arquivo.')}
  }
  async function backup(){
@@ -84,38 +95,36 @@ export default function App(){
  function change(i:number){go(i);filter(0);q('');more(30);toggle(false)}
  async function save(b:Book,s=b.s){
  if(!ready||busy)return
- if(!editor){connect();return}
+
  const item={...b,s,date:Date.now(),t:b.t.trim(),a:b.a.trim()}
- if(item.s!=='Removido'&&JSON.stringify(item).includes(token.current))return err('O token não pode ser publicado.')
+
  if(!item.t)return err('Informe o título.')
  if(item.img&&!/^https:\/\//i.test(item.img))return err('Use um link de imagem com https.')
  if(all.some(x=>x.id!==item.id&&x.s!=='Removido'&&norm(x.t)===norm(item.t)&&norm(x.a)===norm(item.a))&&!all.some(x=>x.id===item.id&&x.t===item.t))return err('Este título já está na biblioteca.')
  err('')
  try{
- await send([...(s==='Removido'?[]:[item]),...all.filter(v=>v.id!==item.id)])
- dialog.current?.close();say('Salvo no GitHub')
- if(edit&&s!=='Removido')change(s==='Sugestão'?1:0)
+ prepare([item])
  }catch(e){err(reason(e))}
  }
  const visible=all.filter(b=>b.s!=='Removido'&&(section===1?b.s==='Sugestão':b.s!=='Sugestão'))
  const matches=visible.filter(b=>(!tab||b.s===(tab===3?'Lido':tabs[tab]))&&norm(b.t+' '+b.a).includes(norm(query.trim()))).sort((a,b)=>order==='Recentes'?(b.date||0)-(a.date||0):order==='Título'?a.t.localeCompare(b.t,'pt'):a.a.localeCompare(b.a,'pt'))
  const b=chosen
- const add=()=>!editor?connect():open({id:crypto.randomUUID(),t:'',a:'',s:section===1?'Sugestão':tab===3?'Lido':tabs[tab]&&tab?tabs[tab]:'Quero ler'},true)
+ const add=()=>open({id:crypto.randomUUID(),t:'',a:'',s:section===1?'Sugestão':tab===3?'Lido':tabs[tab]&&tab?tabs[tab]:'Quero ler'},true)
  return <>
  <header><div className="wrap bar"><button className="logo" onClick={()=>change(0)}><img src="./favicon.svg" width="39" height="39" alt=""/>Margem</button>
  <nav>{nav.map((name,i)=>{const Icon=[LibraryBig,Compass][i];return <button key={i} className={section===i?'current':''} onClick={()=>change(i)}><Icon/>{name}</button>})}</nav>
  <div className="backups"><button className="capas" aria-pressed={show} onClick={toggleCovers}>{show?'Ocultar capas':'Exibir capas'}</button><input type="file" hidden ref={pick} accept=".json,application/json" onChange={e=>{const file=e.target.files?.[0];e.target.value='';if(file)restore(file)}}/>
- <button disabled={!ready||busy} onClick={()=>editor?pick.current?.click():connect()} aria-label="Importar estante" title="Importar estante"><Upload/><span>Importar</span></button>
+ <button disabled={!ready||busy} onClick={()=>pick.current?.click()} aria-label="Importar estante" title="Importar estante"><Upload/><span>Importar</span></button>
  <button disabled={!ready||busy||!all.length} onClick={backup} aria-label="Exportar estante" title="Exportar estante"><Download/><span>Exportar</span></button></div></div></header>
  <main className="wrap" onClick={()=>menu&&toggle(false)}>
  <div className="cloudbar">
- {ready&&<><button onClick={connect} disabled={busy}><Cloud/>{busy?'Sincronizando…':editor?'GitHub conectado':'Habilitar edição'}</button>
- <button disabled={busy} onClick={()=>refresh()}><RefreshCw/>Atualizar</button>
- {editor&&<button disabled={busy} onClick={logout}><LockKeyhole/>Desconectar</button>}</>}
+ {ready&&<><span><Cloud/>{busy?'Sincronizando…':'GitHub · Estante pública'}</span>
+ <button disabled={busy} onClick={()=>refresh()}><RefreshCw/>Atualizar</button></>}
  </div>
+ {sent&&<div className="local">Aguardando o GitHub. Confirme em <b>Create issue</b> na aba do GitHub. <a href="https://github.com/paulociano/margem/issues" target="_blank" rel="noopener noreferrer">Conferir pedidos</a> · <button onClick={dismiss}>Dispensar</button></div>}
  {problem&&<p role="alert">{problem}</p>}
  {!ready?<div className="welcome"><LibraryBig/><h2>Minha estante</h2>{busy?<p>Buscando sua estante no GitHub…</p>:<button className="primary" onClick={()=>refresh()}>Tentar novamente</button>}</div>:<>
- {localCount>0&&<p className="local">{localCount} alterações anteriores neste navegador. <button disabled={busy} onClick={()=>editor?read().then(combine).catch(e=>report(reason(e))):connect()}>Incluir no GitHub</button></p>}
+ {localCount>0&&<p className="local">{localCount} alterações anteriores neste navegador. <button disabled={busy} onClick={()=>read().then(combine).catch(e=>report(reason(e)))}>Incluir no GitHub</button></p>}
  <div className="heading"><h1>{head[section]}</h1><button className="primary add" onClick={add}><Plus/>Adicionar<span> livro</span></button></div>
  {section===1&&<p className="intro">Edições de livraria escolhidas a partir das suas leituras.</p>}
  <div className="tools">{section===0?<div className="tabs">{tabs.map((t,i)=><button className={tab===i?'on':''} key={i} onClick={()=>{filter(i);more(30)}}>{t}{tab===i&&<span>{matches.length}</span>}</button>)}</div>:<span>{matches.length} {matches.length===1?'livro':'livros'}</span>}
@@ -130,29 +139,29 @@ export default function App(){
  {ready&&!matches.length&&<div className="empty"><BookOpen/><h2>{query?'Nenhum resultado':section===1?'Sugestões em dia':'Nenhum livro aqui ainda'}</h2>{query?<button onClick={()=>q('')}>Limpar busca</button>:<button onClick={add}>{'Adicionar livro'}</button>}</div>}
  {matches.length>limit&&<button className="more" onClick={()=>more(limit+30)}>Mostrar mais <ChevronDown/></button>}
  <footer>Margem · <a href="https://github.com/paulociano/margem/blob/acervo/estante.json" target="_blank" rel="noopener noreferrer">Estante pública no GitHub</a> · As alterações são compartilhadas entre dispositivos.</footer></>}</main>
- <dialog ref={connection} onClose={()=>{enterToken('');alertUser('')}}><div className="pad">
- <button className="close icon" onClick={()=>connection.current?.close()} aria-label="Fechar"><X/></button>
- <form onSubmit={e=>{e.preventDefault();refresh(tokenInput.trim()||token.current)}}>
- <h2>Conexão com o GitHub</h2>
- {!editor&&<><label>Token do GitHub <input required={ready} value={tokenInput} type="password" autoComplete="off" placeholder="Token de acesso refinado" onChange={e=>enterToken(e.target.value)}/></label>
- <p>Para editar, <a href={tokenLink} target="_blank" rel="noopener noreferrer">crie um token no GitHub</a> somente para <b>paulociano/margem</b>, com <b>Contents · Read and write</b>. Ele fica na memória desta aba até recarregar ou sair.</p></>}
- <p>Livros, links e observações ficam públicos no histórico do GitHub. Nunca insira o token nos dados de um livro.</p>
- {connectionError&&<p role="alert">{connectionError}</p>}
- {editor?<button type="button" className="primary" disabled={busy} onClick={logout}>Desconectar</button>:<button className="primary" disabled={busy}>{busy?'Conectando…':'Habilitar edição'}</button>}
- </form></div></dialog>
+ <dialog ref={connection}><div className="pad">
+ <button className="close icon" onClick={()=>connection.current?.close()} aria-label="Voltar"><X/></button>
+ {draft&&<><h2>Confirmar no GitHub</h2>
+ <p className="operation">{draft.changes.length===1?draft.changes[0].t+' · '+draft.changes[0].s:draft.changes.length+' registros'}</p>
+ <p>Com a conta <b>paulociano</b>, clique em <b>Create issue</b> (Criar issue) na próxima aba. O GitHub vai registrar o pedido público e atualizar a estante.</p>
+ {draft.copy?<><p>Este pedido é longo. Copie os dados e cole na descrição da issue antes de confirmar.</p>
+ <textarea aria-label="Dados do pedido" readOnly onFocus={e=>e.target.select()} value={draft.body}/>
+ <button className="more" onClick={async()=>{try{await navigator.clipboard.writeText(draft.body);mark(true)}catch{mark(false);alert('Selecione o texto acima e copie manualmente.')}}}>{copied?'Copiado':'Copiar dados'}</button></>:<p>O título e a descrição já vão preenchidos. As observações e os links ficarão públicos.</p>}
+ <a className="primary send" target="_blank" rel="noopener noreferrer" href={draft.href} onClick={()=>follow(draft)}>Continuar no GitHub <ExternalLink/></a></>}
+ </div></dialog>
  <dialog ref={dialog} onClick={e=>{if(e.target===dialog.currentTarget)dialog.current?.close()}}><div className="pad">
  <button className="close icon" aria-label="Fechar" onClick={()=>dialog.current?.close()}><X/></button>
  {b&&(edit?<form onSubmit={e=>{e.preventDefault();save(b)}}><h2>{all.some(v=>v.id===b.id)?'Editar livro':'Adicionar livro'}</h2>
  {([['t','Título'],['a','Autor ou autora'],['img','Link da capa (https://…)']] as const).map(([k,l])=><label key={k}>{l}<input required={k==='t'} maxLength={k==='img'?2000:180} type={k==='img'?'url':'text'} value={b[k]||''} onChange={e=>choose({...b,[k]:e.target.value})}/></label>)}
  <label>Destino<select value={b.s} onChange={e=>choose({...b,s:e.target.value})}>{[...states,'Sugestão'].map(v=><option key={v}>{v}</option>)}</select></label>
  <label>Observação<textarea maxLength={1200} value={b.n||''} onChange={e=>choose({...b,n:e.target.value})}/></label>
- <button className="primary" disabled={!ready||busy}>{busy?'Salvando…':'Salvar livro'}</button>
+ <button className="primary" disabled={!ready||busy}>Revisar no GitHub</button>
  {all.some(v=>v.id===b.id)&&<button disabled={busy} className="remove" type="button" onClick={()=>{if(confirm('Remover este livro da biblioteca?'))save(b,'Removido')}}><Trash2/>Remover livro</button>}</form>:<>
  <div className="summary"><Cover show={show} b={b}/><div><small>{b.source||b.s}</small><h2>{b.t}</h2>{b.a}</div></div>
  {b.n&&<p>{b.n}</p>}
- {editor?<><h3>{b.s==='Sugestão'?'Adicionar à minha biblioteca':'Organizar livro'}</h3>
+ <h3>{b.s==='Sugestão'?'Adicionar à minha biblioteca':'Organizar livro'}</h3>
  <div className="options">{(b.s==='Sugestão'?['Quero ler','Lendo','Lido']:states).map(v=><button disabled={busy||!ready} key={v} className={v===b.s?'primary':''} onClick={()=>save(b,v)}>{b.s===v&&<Check/>}{v==='Lido'&&b.s==='Sugestão'?'Já li':v==='Lido'&&b.s!=='Lido'?'Concluir leitura':v}</button>)}</div>
- <button className="edit" onClick={()=>form(true)}><Pencil/>Editar livro</button></>:<button className="primary enable" onClick={()=>{dialog.current?.close();connect()}}>Habilitar edição</button>}</>)}
+ <button className="edit" onClick={()=>form(true)}><Pencil/>Editar livro</button></>)}
  {error&&<p role="alert">{error}</p>}</div></dialog>
  {msg&&<div role="status" className="toast">{msg}</div>}
  </>
