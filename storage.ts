@@ -39,3 +39,7 @@ export async function write(books:Book[],replace=false){
  }catch(e){tx.abort();fail(e)}
  })
 }
+
+export function serialize(books:Book[]){
+ return JSON.stringify({format:'margem-v1',books:books.map(({id,t,a,s,n,source,img,date})=>({id,t,a,s,n,source,img:img||'',date}))},null,2)
+}

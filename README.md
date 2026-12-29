@@ -15,3 +15,13 @@ Não publique o arquivo de backup no GitHub. A importação é processada no nav
 Use Node.js 22 e npm. Execute `npm install` e `npm run build` após editar app.tsx ou storage.ts. Versione também o app.js gerado. Para testar, rode `python3 -m http.server 8080 --bind 127.0.0.1` no diretório e abra http://127.0.0.1:8080/. O navegador mantém dados locais separados do site publicado.
 
 No GitHub Pages, a origem é a raiz da branch main. As dependências compiladas estão documentadas em THIRD-PARTY.txt.
+
+## JSON reutilizável
+
+Cada exportação inclui os registros atuais, inclusive novas adições. O campo `img` contém o endereço HTTPS da capa ou uma string vazia. Não há imagens embutidas. Para acrescentar uma capa, abra o livro, selecione Editar livro, cole o link direto e salve. Use Exportar para baixar o novo JSON. O arquivo baixado anteriormente não é sobrescrito automaticamente.
+
+```json
+{"format":"margem-v1","books":[{"id":"livro-1","t":"Título","a":"Autoria","s":"Quero ler","img":"","n":"Observação opcional"}]}
+```
+
+Os identificadores precisam ser únicos. Estados válidos para o campo `s` são Na estante, Quero ler, Lendo, Lido, Abandonei e Sugestão. Capas externas são opcionais. Com Exibir capas ligado, o navegador solicita as imagens aos servidores de origem, que podem registrar essas requisições. Links indisponíveis dão lugar a uma capa tipográfica.
