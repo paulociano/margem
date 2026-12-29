@@ -1,0 +1,1378 @@
+{
+  "format": "margem-v1",
+  "books": [
+    {
+      "id": 207,
+      "t": "Madame Castela",
+      "a": "Mariana Machado",
+      "s": "Lido",
+      "n": "Achei a história muito previsível.",
+      "img": "https://framerusercontent.com/images/EixLMs85t8nWR5RoSbIfMv3p7A.webp"
+    },
+    {
+      "id": 201,
+      "t": "O rouxinol",
+      "a": "Kristin Hannah",
+      "n": "Exemplar físico · Arqueiro, coleção Pop Chic.\n\nNa França ocupada, duas irmãs escolhem formas muito diferentes de resistir. Uma próxima leitura para quem se envolveu com as irmãs de Herdeiras do mar.",
+      "s": "Quero ler",
+      "img": "https://img.travessa.com.br/livro/GR/d6/d60ab69a-3910-49b3-b977-9a969f5ff18a.jpg"
+    },
+    {
+      "id": 112,
+      "t": "Herdeiras do mar",
+      "a": "Mary Lynn Bracht",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1124299/HERDEIRAS_DO_MAR_15910311261124299SK1591031127B.jpg"
+    },
+    {
+      "id": 42,
+      "t": "A Ilha das Árvores Perdidas",
+      "a": "Elif Shafak",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12226843/A_ILHA_DAS_ARVORES_PERDIDAS_166119363912226843SK-V11661193639B.jpg"
+    },
+    {
+      "id": 81,
+      "t": "Tudo é rio",
+      "a": "Carla Madeira",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/435848/TUDO_E_RIO_1732165961435848SK-V11732165963B.jpg"
+    },
+    {
+      "id": 202,
+      "t": "Água de barrela",
+      "a": "Eliana Alves Cruz",
+      "n": "Gerações de lavadeiras preservam a memória de uma família. Para voltar ao encontro entre história e intimidade que atravessa Torto arado.",
+      "s": "Quero ler",
+      "img": "https://img.travessa.com.br/livro/GR/5c/5cfa32af-a20b-47ed-8186-da79584381eb.jpg"
+    },
+    {
+      "id": 144,
+      "t": "Torto arado",
+      "a": "Itamar Vieira Junior",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/915037/TORTO_ARADO_1606586912915037SK1606586913B.jpg"
+    },
+    {
+      "id": 136,
+      "t": "A metade perdida",
+      "a": "Brit Bennett",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11817272/A_METADE_PERDIDA_161876668311817272SK-V11618766684B.jpg"
+    },
+    {
+      "id": 7,
+      "t": "Véspera",
+      "a": "Carla Madeira",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12033187/33ba1f8b7b47215baa4b2e03d52131a8B.jpg"
+    },
+    {
+      "id": 88,
+      "t": "Pachinko",
+      "a": "Min Jin Lee",
+      "s": "Lido",
+      "img": "https://img.travessa.com.br/livro/GR/ea/eaa1c59b-b257-455b-bc82-1f0d7e89bc19.jpg"
+    },
+    {
+      "id": 1,
+      "t": "Quando",
+      "a": "Carla Madeira",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/122677684/6371f3739065ea246ebcede718a70116.jpg"
+    },
+    {
+      "id": 51,
+      "t": "O Enigma do Quarto 622",
+      "a": "Joël Dicker",
+      "s": "Lido",
+      "n": "Exemplar físico · Clube Intrínsecos, edição 027 · Capa azul",
+      "img": "https://capivararesenha.com.br/wp-content/uploads/2021/02/enigma-1.jpg"
+    },
+    {
+      "id": 203,
+      "t": "Na outra noite",
+      "a": "Luci Collin",
+      "n": "Seis partes e diferentes vozes retomam lembranças de décadas da história brasileira. A estrutura fragmentada pede mais atenção.",
+      "s": "Quero ler",
+      "img": "https://framerusercontent.com/images/zG8ScjTnomuF5J59w2pEFEyaEE.webp"
+    },
+    {
+      "id": 204,
+      "t": "Canção para ninar menino grande",
+      "a": "Conceição Evaristo",
+      "s": "Quero ler",
+      "img": "https://img.travessa.com.br/livro/GR/b2/b23d3ad6-48f8-425c-88d5-46e6ddd471f1.jpg"
+    },
+    {
+      "id": 205,
+      "t": "Crime e castigo",
+      "a": "Fiódor Dostoiévski",
+      "s": "Quero ler",
+      "n": "Exemplar físico · Principis",
+      "img": "https://cirandacultural.fbitsstatic.net/img/p/livro-principis-crime-e-castigo-70947/257463.jpg"
+    },
+    {
+      "id": 206,
+      "t": "O conto da ilha desconhecida",
+      "a": "José Saramago",
+      "s": "Quero ler",
+      "img": "https://img.travessa.com.br/livro/GR/29/29aea600-07e6-4c52-871b-67d3d052981d.jpg"
+    },
+    {
+      "id": 46,
+      "t": "O avesso da pele",
+      "a": "Jeferson Tenório",
+      "s": "Lido",
+      "img": "https://img.travessa.com.br/livro/GR/34/34ae205b-6f7e-47f2-9122-d782c94e26f3.jpg"
+    },
+    {
+      "id": 22,
+      "t": "A História de Shuggie Bain",
+      "a": "Douglas Stuart",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12014670/A_HISTORIA_DE_SHUGGIE_BAIN_163812816912014670SK-V11638128170B.jpg"
+    },
+    {
+      "id": 103,
+      "t": "Quarto de despejo",
+      "a": "Carolina Maria de Jesus",
+      "s": "Lido",
+      "img": "https://img.travessa.com.br/livro/GR/90/900e53c5-cbdb-459d-91fd-a958d2a70f51.jpg"
+    },
+    {
+      "id": 94,
+      "t": "Arlindo",
+      "a": "Ilustralu",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11771147/ARLINDO_161111354611771147SK1611113546B.jpg"
+    },
+    {
+      "id": 87,
+      "t": "A hora da estrela",
+      "a": "Clarice Lispector",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/183/A_HORA_DA_ESTRELA_1604802635183SK1604802641B.jpg"
+    },
+    {
+      "id": 21,
+      "t": "Salvar o fogo",
+      "a": "Itamar Vieira Junior",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/122268161/SALVAR_O_FOGO_1683401705122268161SK-V11683401706B.jpg"
+    },
+    {
+      "id": 151,
+      "t": "Pequeno manual antirracista",
+      "a": "Djamila Ribeiro",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/990975/PEQUENO_MANUAL_ANTIRRACISTA_1684123418990975SK-V11684123420B.jpg"
+    },
+    {
+      "id": 150,
+      "t": "A insustentável leveza do ser",
+      "a": "Milan Kundera",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/300/A_INSUSTENTAVEL_LEVEZA_DO_SER_1623722931300SK-V11623722948B.jpg"
+    },
+    {
+      "id": 140,
+      "t": "O Colecionador",
+      "a": "John Fowles",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1582/O_COLECIONADOR_15198537521582SK1519853752B.jpg"
+    },
+    {
+      "id": 208,
+      "t": "Uma vida pequena",
+      "a": "Hanya Yanagihara",
+      "s": "Na estante",
+      "img": "https://img.travessa.com.br/livro/GR/15/1562110b-8c70-4bc3-85ca-3e06794be691.jpg"
+    },
+    {
+      "id": 209,
+      "t": "Maus",
+      "a": "Art Spiegelman",
+      "s": "Na estante",
+      "img": "https://img.travessa.com.br/livro/GR/23/23e37feb-428b-4ee9-bf7c-d6f97aed7c3b.jpg"
+    },
+    {
+      "id": 210,
+      "t": "Pinóquio",
+      "a": "Carlo Collodi",
+      "s": "Quero ler",
+      "n": "Exemplar físico · DarkSide Books",
+      "img": "https://darkside.vtexassets.com/arquivos/ids/198376/capa-pinoquio.jpg?v=638742939547400000"
+    },
+    {
+      "id": 213,
+      "t": "Anna Kariênina",
+      "a": "Liev Tolstói",
+      "s": "Abandonei",
+      "img": "https://img.travessa.com.br/livro/GR/5c/5c0a6e06-b6d0-4d66-b71e-bbfe804471a3.jpg"
+    },
+    {
+      "id": 0,
+      "t": "Todo Mundo é Lua",
+      "a": "",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/122698690/80c7114d28699ac49bbd65fff6446807.jpg"
+    },
+    {
+      "id": 2,
+      "t": "Os supridores",
+      "a": "José Falero",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11663254/OS_SUPRIDORES_160349278111663254SK1603492781B.jpg"
+    },
+    {
+      "id": 3,
+      "t": "Entre o Quadro e a Parede",
+      "a": "Ana Pereira de Mattos",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/122285589/ENTRE_O_QUADRO_E_A_PAREDE_1678476385122285589SK-V11678476386B.jpg"
+    },
+    {
+      "id": 4,
+      "t": "Criando Clientes Vendedores",
+      "a": "Rodrigo Noll",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/122428004/CRIANDO_CLIENTES_VENDEDORES_1709565447122428004SK-V11709565448B.jpg"
+    },
+    {
+      "id": 5,
+      "t": "Ainda estou aqui",
+      "a": "Marcelo Rubens Paiva",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/518275/8075bc3fb1812c374d026aace2709779.jpg"
+    },
+    {
+      "id": 6,
+      "t": "Mata Doce",
+      "a": "Luciany Aparecida",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/122350009/MATA_DOCE_1691722593122350009SK-V11691722594B.jpg"
+    },
+    {
+      "id": 8,
+      "t": "A casa dos budas ditosos",
+      "a": "João Ubaldo Ribeiro",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1919/A_CASA_DOS_BUDAS_DITOSOS_16569955111919SK-V11656995512B.jpg"
+    },
+    {
+      "id": 9,
+      "t": "A vida invisível de Eurídice Gusmão",
+      "a": "Martha Batalha",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/573067/A_VIDA_INVISIVEL_DE_EURIDICE_G_1581481861573067SK1581481862B.jpg"
+    },
+    {
+      "id": 10,
+      "t": "Assim na terra como embaixo da terra",
+      "a": "Ana Paula Maia",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/678629/ASSIM_NA_TERRA_COMO_EMBAIXO_DA_1494341978678629SK1494341979B.jpg"
+    },
+    {
+      "id": 11,
+      "t": "Fim",
+      "a": "Fernanda Torres",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/355055/FIM_1433015540355055SK1433015540B.jpg"
+    },
+    {
+      "id": 12,
+      "t": "Minha metade silenciosa",
+      "a": "Andrew Smith",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/366454/MINHA_METADE_SILENCIOSA_1388755425B.jpg"
+    },
+    {
+      "id": 13,
+      "t": "A casa no mar cerúleo",
+      "a": "TJ Klune",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12145042/A_CASA_NO_MAR_CERULEO_172895214512145042SK-V11728952146B.jpg"
+    },
+    {
+      "id": 14,
+      "t": "O Circo da Noite",
+      "a": "Erin Morgenstern",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/210278/O_CIRCO_DA_NOITE_1428111291210278SK1428111291B.jpg"
+    },
+    {
+      "id": 15,
+      "t": "Uma noite com Sabrina Love",
+      "a": "Pedro Mairal",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/973853/UMA_NOITE_COM_SABRINA_LOVE_1568843837973853SK1568843838B.jpg"
+    },
+    {
+      "id": 16,
+      "t": "A palavra que resta",
+      "a": "Stênio Gardel",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11802021/A_PALAVRA_QUE_RESTA_161305421011802021SK-V11613054210B.jpg"
+    },
+    {
+      "id": 17,
+      "t": "O pintor de memórias",
+      "a": "Gwendolyn Womack",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/589931/O_PINTOR_DE_MEMORIAS_1465776975589931SK1465776975B.jpg"
+    },
+    {
+      "id": 18,
+      "t": "A ilha",
+      "a": "Adrian McKinty",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/122242342/A_ILHA_1680879191122242342SK-V11680879192B.jpg"
+    },
+    {
+      "id": 19,
+      "t": "E No Final a Morte",
+      "a": "Agatha Christie",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1718/E_NO_FINAL_A_MORTE_1278677349B.jpg"
+    },
+    {
+      "id": 20,
+      "t": "Querida Konbini",
+      "a": "Sayaka Murata",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/807347/QUERIDA_KONBINI_1566221752807347SK1566221752B.jpg"
+    },
+    {
+      "id": 23,
+      "t": "Daqui Pra Baixo",
+      "a": "Jason Reynolds",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/672370/DAQUI_PRA_BAIXO_1563312256672370SK1563312256B.jpg"
+    },
+    {
+      "id": 24,
+      "t": "Como ficar podre de rico na Ásia emergente",
+      "a": "Mohsin Hamid",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/397567/COMO_FICAR_PODRE_DE_RICO_NA_S_1679445006397567SK-V11679445007B.jpg"
+    },
+    {
+      "id": 25,
+      "t": "A vida invisível de Addie LaRue",
+      "a": "V. E. Schwab",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11954882/A_VIDA_INVISVEL_DE_ADDIE_LARUE_2756026888B.jpg"
+    },
+    {
+      "id": 26,
+      "t": "O país das mulheres",
+      "a": "Gioconda Belli",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/191639/O_PAIS_DAS_MULHERES_1545616324191639SK1545616324B.jpg"
+    },
+    {
+      "id": 27,
+      "t": "Os três instrumentos da morte (Mistério e Suspense)",
+      "a": "G. K. Chesterton",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/197284/OS_TRS_INSTRUMENTOS_DA_MORTE_3862886218B.jpg"
+    },
+    {
+      "id": 28,
+      "t": "Migrações",
+      "a": "Charlotte McConaghy",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1284549/MIGRACOES_16752712711284549SK-V11675271272B.jpg"
+    },
+    {
+      "id": 29,
+      "t": "Escuta, formosa Márcia",
+      "a": "Marcello Quintanilha",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11929318/ESCUTAN_FORMOSA_MARCIA_162345341311929318SK-V11623453414B.jpg"
+    },
+    {
+      "id": 30,
+      "t": "Mistério no Caribe",
+      "a": "Agatha Christie",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1723/MISTERIO_NO_CARIBE_14257004991723SK1425700499B.jpg"
+    },
+    {
+      "id": 31,
+      "t": "Mama (TAG Curadoria #Janeiro/23)",
+      "a": "Terry McMillan",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/122245031/MAMA_1672156896122245031SK-V11672156897B.jpg"
+    },
+    {
+      "id": 32,
+      "t": "O roubo dos pássaros",
+      "a": "Christy Lefteri",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12232641/O_ROUBO_DOS_PASSAROS_166238763612232641SK-V11662387637B.jpg"
+    },
+    {
+      "id": 33,
+      "t": "Ninguém escreve ao coronel",
+      "a": "Gabriel García Márquez",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/476/NINGUEM_ESCREVE_AO_CORONEL_1393526382B.jpg"
+    },
+    {
+      "id": 34,
+      "t": "Alguém para correr comigo (Tag Curadoria Dezembro/2022)",
+      "a": "David Grossman",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/9019/ALGUM_PARA_CORRER_COMIGO_16693088209019SK-V11669308821B.jpg"
+    },
+    {
+      "id": 35,
+      "t": "Mapeamento de experiência",
+      "a": "Jim Kalbach",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/710174/MAPEAMENTO_DE_EXPERINCIA_95108900B.jpg"
+    },
+    {
+      "id": 36,
+      "t": "O mistério de Henri Pick",
+      "a": "David Foenkinos",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/122223132/0765d092890aee87493750ac3b437aa7.jfif"
+    },
+    {
+      "id": 37,
+      "t": "As maravilhas",
+      "a": "Elena Medel",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/122222407/AS_MARAVILHAS_1666622540122222407SK-V11666622541B.jpg"
+    },
+    {
+      "id": 38,
+      "t": "Aprender a falar com as plantas",
+      "a": "Marta Orriols",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12010066/APRENDER_A_FALAR_COM_AS_PLANTA_163401972112010066SK-V11634019723B.jpg"
+    },
+    {
+      "id": 39,
+      "t": "Apocalipse bebê (Tag Curadoria #outubro 20)",
+      "a": "Virginie Despentes",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12242008/APOCALIPSE_BEBE_170308973112242008SK-V11703089732B.jpg"
+    },
+    {
+      "id": 40,
+      "t": "Honra",
+      "a": "Elif Shafak",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12083723/HONRA_166454773012083723SK-V11664547730B.jpg"
+    },
+    {
+      "id": 41,
+      "t": "Os treze problemas",
+      "a": "Agatha Christie",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/589/OS_TREZE_PROBLEMAS_1710539338589SK-V11710539340B.jpg"
+    },
+    {
+      "id": 43,
+      "t": "Alguém que você conhece",
+      "a": "Shari Lapena",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12227625/ALGUEM_QUE_VOCE_CONHECE_166473593612227625SK-V11664735937B.jpg"
+    },
+    {
+      "id": 44,
+      "t": "Cartas para a minha mãe",
+      "a": "",
+      "s": "Lido",
+      "img": "https://img.travessa.com.br/livro/GR/ea/ea24c9d2-08fb-4c0f-b001-35b526b2e23e.jpg"
+    },
+    {
+      "id": 45,
+      "t": "O Passeador De Livros",
+      "a": "Carsten Henn",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12231733/O_PASSEADOR_DE_LIVROS_166378502312231733SK-V11663785024B.jpg"
+    },
+    {
+      "id": 47,
+      "t": "Revista TAG Curadoria - Agosto 2022",
+      "a": "TAG",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12224748/REVISTA_TAG_CURADORIA__AGOSTO_172365987712224748SK-V11723659878B.jpg"
+    },
+    {
+      "id": 48,
+      "t": "Revista TAG inéditos agosto 2022",
+      "a": "TAG",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12213189/REVISTA_TAG_INEDITOS_AGOSTO_20_165894942612213189SK-V11658949427B.jpg"
+    },
+    {
+      "id": 49,
+      "t": "Escritores & amantes",
+      "a": "Lily King",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12212694/ESCRITORES_E_AMANTES_166090940512212694SK-V11660909406B.jpg"
+    },
+    {
+      "id": 50,
+      "t": "Com armas sonolentas (TAG Curadoria #Agosto 202)",
+      "a": "Carola Saavedra",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/777489/COM_ARMAS_SONOLENTAS_1349875558B.jpg"
+    },
+    {
+      "id": 52,
+      "t": "Os sofrimentos do jovem Werther (TAG Experiências Literárias)",
+      "a": "Johann Wolfgang von Goethe",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1138/OS_SOFRIMENTOS_DO_JOVEM_WERTHE_16572163951138SK-V11657216396B.jpg"
+    },
+    {
+      "id": 53,
+      "t": "A trégua (TAG Curadoria - Set/2021)",
+      "a": "Primo Levi",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/6136/A_TREGUA_16905051946136SK-V11690505195B.jpg"
+    },
+    {
+      "id": 54,
+      "t": "K.",
+      "a": "Bernardo Kucinski",
+      "s": "Lido",
+      "img": "https://img.travessa.com.br/livro/GR/78/781053e7-3c83-4494-93ba-2ce0d41d8c4c.jpg"
+    },
+    {
+      "id": 55,
+      "t": "As vitoriosas",
+      "a": "Laetitia Colombani",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12198676/AS_VITORIOSAS_165802186012198676SK-V11658021861B.jpg"
+    },
+    {
+      "id": 56,
+      "t": "Revista TAG inéditos julho 2022",
+      "a": "TAG",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12198502/REVISTA_TAG_INEDITOS_JULHO_202_165638401912198502SK-V11656384019B.jpg"
+    },
+    {
+      "id": 57,
+      "t": "Pheby",
+      "a": "Sadeqa Johnson",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12198457/PHEBY_165641336512198457SK-V11656413366B.jpg"
+    },
+    {
+      "id": 58,
+      "t": "Convite para um homicídio",
+      "a": "Agatha Christie",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1044/CONVITE_PARA_UM_HOMICIDIO_16231744511044SK-V11623174459B.jpg"
+    },
+    {
+      "id": 59,
+      "t": "A casa das belas adormecidas",
+      "a": "Yasunari Kawabata",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/2004/A_CASA_DAS_BELAS_ADORMECIDAS_16439850242004SK-V11643985025B.jpg"
+    },
+    {
+      "id": 60,
+      "t": "Cartas na Mesa",
+      "a": "Agatha Christie",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1224/CARTAS_NA_MESA_15422828681224SK1542282869B.jpg"
+    },
+    {
+      "id": 61,
+      "t": "Morte no Nilo",
+      "a": "Agatha Christie",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1202/MORTE_NO_NILO_15978889841202SK1597888987B.jpg"
+    },
+    {
+      "id": 62,
+      "t": "Sócios no Crime",
+      "a": "Agatha Christie",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/2110/SOCIOS_NO_CRIME_1267291465B.jpg"
+    },
+    {
+      "id": 63,
+      "t": "Greenwich Park",
+      "a": "Katherine Faulkner",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12171483/GREENWICH_PARK_165383338312171483SK-V11653833384B.jpg"
+    },
+    {
+      "id": 64,
+      "t": "HEX",
+      "a": "Thomas Olde Heuvelt",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/720864/HEX_1754693359720864SK-V11754693361B.jpg"
+    },
+    {
+      "id": 65,
+      "t": "Matéria escura",
+      "a": "Blake Crouch",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/645465/MATERIA_ESCURA_1484658590645465SK1484658590B.jpg"
+    },
+    {
+      "id": 66,
+      "t": "O jardim de bronze",
+      "a": "Gustavo Malajovich",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11654859/O_JARDIM_DE_BRONZE_169041851611654859SK-V11690418517B.jpg"
+    },
+    {
+      "id": 67,
+      "t": "Nascido do crime",
+      "a": "Trevor Noah",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1050091/NASCIDO_DO_CRIME_3114375513B.jpg"
+    },
+    {
+      "id": 68,
+      "t": "Toda luz que não podemos ver",
+      "a": "Anthony Doerr",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/440816/TODA_LUZ_QUE_NAO_PODEMOS_VER_1426788848440816SK1426788848B.jpg"
+    },
+    {
+      "id": 69,
+      "t": "O filho de mil homens",
+      "a": "Valter Hugo Mãe",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/192940/O_FILHO_DE_MIL_HOMENS_1603768955192940SK1603768957B.jpg"
+    },
+    {
+      "id": 70,
+      "t": "Leve-me Com Você",
+      "a": "Catherine Ryan Hyde",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/685965/LEVEME_COM_VOCE_1524245869685965SK1524245869B.jpg"
+    },
+    {
+      "id": 71,
+      "t": "A guerra não tem rosto de mulher",
+      "a": "Svetlana Aleksiévitch",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/584561/A_GUERRA_NAO_TEM_ROSTO_DE_MULH_1463281765584561SK1463281765B.jpg"
+    },
+    {
+      "id": 72,
+      "t": "A Influencer",
+      "a": "Ellery Lloyd",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11777503/A_INFLUENCER_165178461811777503SK-V11651784619B.jpg"
+    },
+    {
+      "id": 73,
+      "t": "O bosque das coisas perdidas",
+      "a": "Shea Ernshaw",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12070890/O_BOSQUE_DAS_COISAS_PERDIDAS_164277902912070890SK-V11642779029B.jpg"
+    },
+    {
+      "id": 74,
+      "t": "A Lista de Convidados",
+      "a": "Lucy Foley",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11779550/A_LISTA_DE_CONVIDADOS_161585699111779550SK-V11615856992B.jpg"
+    },
+    {
+      "id": 75,
+      "t": "A Troca",
+      "a": "Beth O’Leary",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11604945/A_TROCA_160165421911604945SK1601654219B.jpg"
+    },
+    {
+      "id": 76,
+      "t": "As Outras Pessoas",
+      "a": "C. J. Tudor",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1140667/AS_OUTRAS_PESSOAS_15893191971140667SK1589319198B.jpg"
+    },
+    {
+      "id": 77,
+      "t": "Recursão",
+      "a": "Blake Crouch",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/980390/RECURSO_3230362614B.jpg"
+    },
+    {
+      "id": 78,
+      "t": "Nove Desconhecidos",
+      "a": "Liane Moriarty",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/849368/NOVE_DESCONHECIDOS_1553106623849368SK1553106623B.jpg"
+    },
+    {
+      "id": 79,
+      "t": "O construtor de pontes",
+      "a": "Markus Zusak",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/832270/O_CONSTRUTOR_DE_PONTES_1548177486832270SK1548177490B.jpg"
+    },
+    {
+      "id": 80,
+      "t": "O Desaparecimento de Stephanie Mailer",
+      "a": "Joël Dicker",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/814222/O_DESAPARECIMENTO_DE_STEPHANIE_1543497866814222SK1543497867B.jpg"
+    },
+    {
+      "id": 82,
+      "t": "Angola Janga",
+      "a": "Marcelo D’Salete",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/727769/bcca22b4226c0dc2b9ca25e2e2c4a41bB.jpg"
+    },
+    {
+      "id": 83,
+      "t": "A pintora de henna",
+      "a": "Alka Joshi",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12078401/A_PINTORA_DE_HENNA_164151286512078401SK-V11641512866B.jpg"
+    },
+    {
+      "id": 84,
+      "t": "A Pequena Loja de Venenos",
+      "a": "Sarah Penner",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11621771/A_PEQUENA_LOJA_DE_VENENOS_165194340511621771SK-V11651943406B.jpg"
+    },
+    {
+      "id": 85,
+      "t": "Heartstopper",
+      "a": "Alice Oseman",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11734125/HEARTSTOPPER_164277346511734125SK-V11642773466B.jpg"
+    },
+    {
+      "id": 86,
+      "t": "Objetos cortantes",
+      "a": "Gillian Flynn",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/21788/OBJETOS_CORTANTES__141997120521788SK1419971205B.jpg"
+    },
+    {
+      "id": 89,
+      "t": "Cem anos de solidão",
+      "a": "Gabriel García Márquez",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/141/CEM_ANOS_DE_SOLIDAO_1639936027141SK-V11639936031B.jpg"
+    },
+    {
+      "id": 90,
+      "t": "Um lugar bem longe daqui",
+      "a": "Delia Owens",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/875678/UM_LUGAR_BEM_LONGE_DAQUI_1560535745875678SK1560535745B.jpg"
+    },
+    {
+      "id": 91,
+      "t": "O pacifista",
+      "a": "John Boyne",
+      "s": "Lido",
+      "img": "https://img.travessa.com.br/livro/GR/2a/2ada8cae-9559-48d3-b413-52f82bee597e.jpg"
+    },
+    {
+      "id": 92,
+      "t": "Não Sou Eu, é Você",
+      "a": "Mhairi McFarlane",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/582751/NAO_SOU_EUN_E_VOCE_1462912084582751SK1462912084B.jpg"
+    },
+    {
+      "id": 93,
+      "t": "A Porta no Muro (Sociedade das Relíquias Literárias #5)",
+      "a": "H. G. Wells",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1276923/A_PORTA_NO_MURO_15964824651276923SK1596482466B.jpg"
+    },
+    {
+      "id": 95,
+      "t": "Um milhão de finais felizes",
+      "a": "Vitor Martins",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1241980/UM_MILHAO_DE_FINAIS_FELIZES_17368281851241980SK-V11736828200B.jpg"
+    },
+    {
+      "id": 96,
+      "t": "Persépolis",
+      "a": "Marjane Satrapi",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/182/PERSEPOLIS_1721695740182SK-V11721695743B.jpg"
+    },
+    {
+      "id": 97,
+      "t": "Crônica de uma morte anunciada",
+      "a": "Gabriel García Márquez",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/469/CRONICA_DE_UMA_MORTE_ANUNCIADA_1684119001469SK-V11684119002B.jpg"
+    },
+    {
+      "id": 98,
+      "t": "A metamorfose",
+      "a": "Franz Kafka",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/346/A_METAMORFOSE_1554047511346SK1554047513B.jpg"
+    },
+    {
+      "id": 99,
+      "t": "Vamos comprar um poeta (Coleção Gira)",
+      "a": "Afonso Cruz",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/608779/VAMOS_COMPRAR_UM_POETA_1656275729608779SK-V11656275730B.jpg"
+    },
+    {
+      "id": 100,
+      "t": "Fun Home",
+      "a": "Alison Bechdel",
+      "s": "Lido",
+      "img": "https://img.travessa.com.br/livro/GR/30/30daaeb4-027f-462e-97aa-b98a73542644.jpg"
+    },
+    {
+      "id": 101,
+      "t": "Dois Garotos Se Beijando",
+      "a": "David Levithan",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/435340/DOIS_GAROTOS_SE_BEIJANDO_1423523721435340SK1423523721B.jpg"
+    },
+    {
+      "id": 102,
+      "t": "Nem Todo Amor Tem Um Final Feliz. E Tá Tudo Bem",
+      "a": "Felipe Rocha",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1087777/NEM_TODO_AMOR_TEM_UM_FINAL_FEL_15798806261087777SK1579880627B.jpg"
+    },
+    {
+      "id": 104,
+      "t": "O beijo do rio",
+      "a": "Stefano Volp",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12132677/O_BEIJO_DO_RIO_164856917712132677SK-V11648569177B.jpg"
+    },
+    {
+      "id": 105,
+      "t": "O parque das irmãs magníficas (eBook)",
+      "a": "Camila Sosa Villada",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11920328/O_PARQUE_DAS_IRMAS_MAGNIFICAS_162618929011920328SK-V11626189296B.jpg"
+    },
+    {
+      "id": 106,
+      "t": "O quarto de Giovanni",
+      "a": "James Baldwin",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/9331/O_QUARTO_DE_GIOVANNI_1969534541B.jpg"
+    },
+    {
+      "id": 107,
+      "t": "A ilha do dr. Moreau",
+      "a": "H. G. Wells",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/725236/A_ILHA_DO_DR_MOREAU_1509044361725236SK1509044362B.jpg"
+    },
+    {
+      "id": 108,
+      "t": "A Casa Torta",
+      "a": "Agatha Christie",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/3463/A_CASA_TORTA_15082801373463SK1508280137B.jpg"
+    },
+    {
+      "id": 109,
+      "t": "Um corpo na biblioteca",
+      "a": "Agatha Christie",
+      "s": "Lido",
+      "img": "https://img.travessa.com.br/livro/GR/43/43dbf2d0-121d-4d6a-8100-eb18373ee43f.jpg"
+    },
+    {
+      "id": 110,
+      "t": "O adversário secreto",
+      "a": "Agatha Christie",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11747651/155b773a3534841c7a6daaedcfd6f572B.jpg"
+    },
+    {
+      "id": 111,
+      "t": "Aristóteles e Dante mergulham nas águas do mundo (Aristóteles e Dante #2)",
+      "a": "Benjamin Alire Sáenz",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11993496/ARISTOTELES_E_DANTE_MERGULHAM__166425212111993496SK-V11664252122B.jpg"
+    },
+    {
+      "id": 113,
+      "t": "A segunda vida de Missy",
+      "a": "Beth Morrey",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11665021/A_SEGUNDA_VIDA_DE_MISSY_160756747611665021SK1607567477B.jpg"
+    },
+    {
+      "id": 114,
+      "t": "A garota que não se calou",
+      "a": "Abi Daré",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/885236/A_GAROTA_QUE_NAO_SE_CALOU_1624041894885236SK-V11624041897B.jpg"
+    },
+    {
+      "id": 115,
+      "t": "Mulheres negras não deveriam morrer exaustas",
+      "a": "Jayne Allen",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12093653/MULHERES_NEGRAS_NAO_DEVERIAM_M_164279703112093653SK-V11642797031B.jpg"
+    },
+    {
+      "id": 116,
+      "t": "Homo Deus",
+      "a": "Yuval Noah Harari",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/611971/HOMO_DEUS_1473853530611971SK1473853530B.jpg"
+    },
+    {
+      "id": 117,
+      "t": "Sapiens",
+      "a": "Yuval Noah Harari",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/439373/SAPIENS_1513639649439373SK1513639649B.jpg"
+    },
+    {
+      "id": 118,
+      "t": "Os Pilares da Terra (Os Pilares da Terra #1)",
+      "a": "Ken Follett",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1865/OS_PILARES_DA_TERRA_15551262481865SK1555126249B.jpg"
+    },
+    {
+      "id": 119,
+      "t": "Todas as cores do céu",
+      "a": "Amita Trasi",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/833710/TODAS_AS_CORES_DO_CEU_1736828485833710SK-V11736828490B.jpg"
+    },
+    {
+      "id": 120,
+      "t": "Aristotle and Dante Discover the Secrets of the Universe (Aristotle and Dante #1)",
+      "a": "Benjamin Alire Sáenz",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/221517/ARISTOTLE_AND_DANTE_DISCOVER_THE_SECRETS_1330013289B.jpg"
+    },
+    {
+      "id": 121,
+      "t": "O olho mais azul",
+      "a": "Toni Morrison",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/6173/O_OLHO_MAIS_AZUL_3009226191B.jpg"
+    },
+    {
+      "id": 122,
+      "t": "Amor de Capitu",
+      "a": "Fernando Sabino",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/549647/AMOR_DE_CAPITU_1562931375549647SK1562931375B.jpg"
+    },
+    {
+      "id": 123,
+      "t": "Vidas secas",
+      "a": "Graciliano Ramos",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/770/VIDAS_SECAS_1494117981770SK1494117983B.jpg"
+    },
+    {
+      "id": 124,
+      "t": "Senhora (Reencontro)",
+      "a": "José de Alencar",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/534/SENHORA_1689272284534SK-V11689272287B.jpg"
+    },
+    {
+      "id": 125,
+      "t": "O Primo Basílio (Biblioteca Folha #2)",
+      "a": "Eça de Queirós",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/492/O_PRIMO_BASILIO_1246903686B.jpg"
+    },
+    {
+      "id": 126,
+      "t": "A outra face",
+      "a": "Deborah Ellis",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/24727/A_OUTRA_FACE_169249268724727SK-V11692492688B.jpg"
+    },
+    {
+      "id": 127,
+      "t": "A Garota do Lago",
+      "a": "Charlie Donlea",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/636009/A_GAROTA_DO_LAGO_1646054957636009SK-V11646054960B.jpg"
+    },
+    {
+      "id": 128,
+      "t": "A biblioteca da meia-noite",
+      "a": "Matt Haig",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11927296/A_BIBLIOTECA_DA_MEIANOITE_167245772611927296SK-V11672457729B.jpg"
+    },
+    {
+      "id": 129,
+      "t": "Sem Família (Clássicos da Literatura Juvenil #15)",
+      "a": "Hector Malot",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/9250/SEM_FAMILIA_14897653859250SK1489765386B.jpg"
+    },
+    {
+      "id": 130,
+      "t": "A paciente silenciosa",
+      "a": "Alex Michaelides",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/853010/A_PACIENTE_SILENCIOSA_1550411916853010SK1550411917B.jpg"
+    },
+    {
+      "id": 131,
+      "t": "Os sete maridos de Evelyn Hugo",
+      "a": "Taylor Jenkins Reid",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/866308/OS_SETE_MARIDOS_DE_EVELYN_HUGO_1719118373866308SK-V11719118381B.jpg"
+    },
+    {
+      "id": 132,
+      "t": "Pessoas normais",
+      "a": "Sally Rooney",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/884818/PESSOAS_NORMAIS_1560341630884818SK1560341631B.jpg"
+    },
+    {
+      "id": 133,
+      "t": "O perigo de uma história única",
+      "a": "Chimamanda Ngozi Adichie",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/906658/O_PERIGO_DE_UMA_HISTORIA_UNICA_1562798045906658SK1562798045B.jpg"
+    },
+    {
+      "id": 134,
+      "t": "O livro dos anseios",
+      "a": "Sue Monk Kidd",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1193186/O_LIVRO_DOS_ANSEIOS_16460549371193186SK-V11646054938B.jpg"
+    },
+    {
+      "id": 135,
+      "t": "Pátria",
+      "a": "Fernando Aramburu",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/898478/PTRIA_2081594919B.jpg"
+    },
+    {
+      "id": 137,
+      "t": "Pedro Páramo",
+      "a": "Juan Rulfo",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/15586/PEDRO_PARAMO_1235485608B.jpg"
+    },
+    {
+      "id": 138,
+      "t": "O Segundo Sexo",
+      "a": "Simone de Beauvoir",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/14878/O_SEGUNDO_SEXO_2660705428B.jpg"
+    },
+    {
+      "id": 139,
+      "t": "O Prisioneiro do Céu (O Cemitério dos Livros Esquecidos #3)",
+      "a": "Carlos Ruiz Zafón",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/237336/O_PRISIONEIRO_DO_CEU_1368629307B.jpg"
+    },
+    {
+      "id": 141,
+      "t": "Mulheres, raça e classe",
+      "a": "Angela Davis",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/605204/MULHERESN_RACA_E_CLASSE_1471272733605204SK1471272733B.jpg"
+    },
+    {
+      "id": 142,
+      "t": "Flores para Algernon",
+      "a": "Daniel Keyes",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/747864/FLORES_PARA_ALGERNON_1700530005747864SK-V11700530008B.jpg"
+    },
+    {
+      "id": 143,
+      "t": "Pitadas da Rita",
+      "a": "Rita Lobo",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/394266/PITADAS_DA_RITA_1401585504B.jpg"
+    },
+    {
+      "id": 145,
+      "t": "Dentro da Baleia e outros Ensaios",
+      "a": "George Orwell",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/11843654/DENTRO_DA_BALEIA_E_OUTROS_ENSAIOS_1891205756B.jpg"
+    },
+    {
+      "id": 146,
+      "t": "A Revolução dos Bichos",
+      "a": "George Orwell",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/3074/A_REVOLUO_DOS_BICHOS_3645992854B.jpg"
+    },
+    {
+      "id": 147,
+      "t": "1984",
+      "a": "George Orwell",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/941/1984_1617023794941SK-V11617023803B.jpg"
+    },
+    {
+      "id": 148,
+      "t": "Originais - Como os Inconformistas Mudam o Mundo",
+      "a": "Adam Grant",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/667407/ORIGINAIS__COMO_OS_INCONFORMI_1490783223667407SK1490783223B.jpg"
+    },
+    {
+      "id": 149,
+      "t": "A ARTE DA FERMENTAÇÃO",
+      "a": "Sandor Ellix Katz",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/521464/A_ARTE_DA_FERMENTAO_1439513700521464SK1439513700B.jpg"
+    },
+    {
+      "id": 152,
+      "t": "Verônica e os pinguins",
+      "a": "Hazel Prior",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12098686/VERONICA_E_OS_PINGUINS_164372810312098686SK-V11643728104B.jpg"
+    },
+    {
+      "id": 153,
+      "t": "Harry Potter e a Ordem da Fênix (Harry Potter #5)",
+      "a": "J. K. Rowling",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/359/HARRY_POTTER_E_A_ORDEM_DA_FENIX_1343593292B.jpg"
+    },
+    {
+      "id": 154,
+      "t": "Harry Potter e as relíquias da morte (Harry Potter #7)",
+      "a": "J. K. Rowling",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1200/HARRY_POTTER_E_AS_RELIQUIAS_DA_14475522561200SK1447552256B.jpg"
+    },
+    {
+      "id": 155,
+      "t": "Harry Potter e o enigma do príncipe (Harry Potter #6)",
+      "a": "J. K. Rowling",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/562/HARRY_POTTER_E_O_ENIGMA_DO_PRI_1424051110562SK1424051110B.jpg"
+    },
+    {
+      "id": 156,
+      "t": "Harry Potter e o cálice de fogo (Harry Potter #4)",
+      "a": "J. K. Rowling",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/355/HARRY_POTTER_E_O_CALICE_DE_FOGO_1343592881B.jpg"
+    },
+    {
+      "id": 157,
+      "t": "Harry Potter e o prisioneiro de Azkaban (Harry Potter #3)",
+      "a": "J. K. Rowling",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/358/HARRY_POTTER_E_O_PRISIONEIRO_D_1451338416358SK1451338416B.jpg"
+    },
+    {
+      "id": 158,
+      "t": "Harry Potter e a câmara secreta (Harry Potter #2)",
+      "a": "J. K. Rowling",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/357/HARRY_POTTER_E_A_CAMARA_SECRETA_1343592468B.jpg"
+    },
+    {
+      "id": 159,
+      "t": "Harry Potter e a pedra filosofal (Harry Potter #1)",
+      "a": "J. K. Rowling",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/108/HARRY_POTTER_E_A_PEDRA_FILOSOFAL_1389761588B.jpg"
+    },
+    {
+      "id": 160,
+      "t": "O caçador de pipas",
+      "a": "Khaled Hosseini",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/2/O_CACADOR_DE_PIPAS_1240439978B.jpg"
+    },
+    {
+      "id": 161,
+      "t": "A Moreninha (Série Bom Livro)",
+      "a": "Joaquim Manuel de Macedo",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/529/A_MORENINHA_1531148462529SK1531148467B.jpg"
+    },
+    {
+      "id": 162,
+      "t": "A Cabana",
+      "a": "William P. Young",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/57/A_CABANA_1398878150B.jpg"
+    },
+    {
+      "id": 163,
+      "t": "A Menina que Roubava Livros",
+      "a": "Markus Zusak",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/7/A_MENINA_QUE_ROUBAVA_LIVROS_14476507387SK1447650738B.jpg"
+    },
+    {
+      "id": 164,
+      "t": "Heartstopper",
+      "a": "Alice Oseman",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/1007391/HEARTSTOPPER_16427734761007391SK-V11642773477B.jpg"
+    },
+    {
+      "id": 165,
+      "t": "Heartstopper",
+      "a": "Alice Oseman",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/850819/HEARTSTOPPER_1642773437850819SK-V11642773439B.jpg"
+    },
+    {
+      "id": 166,
+      "t": "Dois Garotos, Um Encontro (Heartstopper #1)",
+      "a": "Alice Oseman",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/785266/HEARTSTOPPER__VOLUME__1025258171B.jpg"
+    },
+    {
+      "id": 167,
+      "t": "Persépolis 4",
+      "a": "Marjane Satrapi",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/33536/PERSEPOLIS_4_1246133773B.jpg"
+    },
+    {
+      "id": 168,
+      "t": "Persépolis 3",
+      "a": "Marjane Satrapi",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/33534/PERSOPOLIS_3_1290354718B.jpg"
+    },
+    {
+      "id": 169,
+      "t": "Persépolis 2",
+      "a": "Marjane Satrapi",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/33532/PERSOPOLIS_2_1343604632B.jpg"
+    },
+    {
+      "id": 170,
+      "t": "Persépolis 1",
+      "a": "Marjane Satrapi",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/33529/PERSEPOLIS_1_1343604329B.jpg"
+    },
+    {
+      "id": 171,
+      "t": "Revista Intrínsecos Nº #046 - Julho/2022",
+      "a": "Intrínsecos",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12201990/REVISTA_INTRINSECOS_046__JULH_165944415112201990SK-V11659444152B.jpg"
+    },
+    {
+      "id": 172,
+      "t": "Revista TAG Curadoria - Julho 2022",
+      "a": "TAG",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12198835/REVISTA_TAG_CURADORIA__JULHO__165644864612198835SK-V11656448647B.jpg"
+    },
+    {
+      "id": 173,
+      "t": "Revista TAG inéditos junho 2022",
+      "a": "TAG",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12181852/REVISTA_TAG_INEDITOS_JUNHO_202_165434834212181852SK-V11654348343B.jpg"
+    },
+    {
+      "id": 174,
+      "t": "Revista TAG inéditos - Janeiro de 2022",
+      "a": "TAG",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12079069/REVISTA_TAG_INEDITOS_JANEIRO_2_164231871512079069SK-V11642318716B.jpg"
+    },
+    {
+      "id": 175,
+      "t": "Revista TAG Ineditos Maio 2022",
+      "a": "TAG",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12155272/REVISTA_TAG_INEDITOS_MAIO_2022_165314602512155272SK-V11653146026B.jpg"
+    },
+    {
+      "id": 176,
+      "t": "Revista TAG Inéditos - Abril 2022 (TAG Inéditos)",
+      "a": "TAG",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12133420/REVISTA_TAG_INEDITOS__ABRIL_2_164856914012133420SK-V11648569141B.jpg"
+    },
+    {
+      "id": 177,
+      "t": "Revista TAG Inéditos - Fevereiro 2022 (TAG Inéditos)",
+      "a": "TAG",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12098688/REVISTA_TAG_INEDITOS__FEVEREI_164385049412098688SK-V11643850495B.jpg"
+    },
+    {
+      "id": 178,
+      "t": "Revista TAG Inéditos - Março 2022",
+      "a": "TAG",
+      "s": "Lido",
+      "img": "https://static.skeelo.com/remote/320/480/100/https://skoob.s3.amazonaws.com/livros/12119144/REVISTA_TAG_INEDITOS__MARCO_2_164623711012119144SK-V11646237110B.jpg"
+    },
+    {
+      "id": 214,
+      "t": "O caminho de casa",
+      "a": "Yaa Gyasi",
+      "source": "Rocco · ISBN 9788532530592",
+      "n": "Duas irmãs nascem na Costa do Ouro e crescem sem se conhecer. Como em Herdeiras do mar, uma separação deixa marcas por gerações. Aqui, cada capítulo passa a palavra a um descendente diferente.",
+      "s": "Sugestão",
+      "img": "https://img.travessa.com.br/livro/GR/f6/f613e6c8-7907-4b03-807c-24fa03702fc3.jpg"
+    },
+    {
+      "id": 212,
+      "t": "Os nomes",
+      "a": "Florence Knapp",
+      "source": "Record · ISBN 9788501923608",
+      "n": "Uma mãe precisa registrar o filho. Três escolhas de nome abrem três futuros para a família. Se você gostou de acompanhar as vidas paralelas de A metade perdida, aqui cada nova versão muda a leitura das outras.",
+      "s": "Sugestão",
+      "img": "https://www.record.com.br/cdn/shop/files/b42297c2776843775501ab2d4a51455e_5bbe8088-2bd8-4287-833e-38604f814f0f.jpg?v=1794617079"
+    },
+    {
+      "id": 215,
+      "t": "Dois irmãos",
+      "a": "Milton Hatoum",
+      "source": "Companhia das Letras · ISBN 9786559211388",
+      "n": "Em Manaus, o filho da empregada tenta descobrir qual dos gêmeos da família é seu pai. Como em O avesso da pele, entender o pai é uma forma de descobrir a própria história. O ritmo é mais pausado e as pistas surgem nas lembranças.",
+      "s": "Sugestão",
+      "img": "https://ciadasletras.vtexassets.com/arquivos/ids/218068/capa-recolor2-9786559211388.jpg?v=639238601239000000"
+    },
+    {
+      "id": 216,
+      "t": "O homem de giz",
+      "a": "C. J. Tudor",
+      "source": "Intrínseca · ISBN 9788551009772",
+      "n": "Um desenho a giz faz um grupo de amigos revisitar um crime da infância. A investigação alterna passado e presente, um dos recursos que você destacou em O desaparecimento de Stephanie Mailer.",
+      "s": "Sugestão",
+      "img": "https://loja.intrinseca.com.br/media/catalog/product/cache/46f7fe62f8e952714854cf0107867196/9/7/9788551009772_20240603160749.jpg"
+    }
+  ]
+}
