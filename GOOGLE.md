@@ -1,12 +1,11 @@
-# Margem no Google Sheets
+# Estante e curadoria do Margem
 
-Versão separada do Pages. Use um projeto privado do Apps Script e uma planilha vazia com a aba de ID zero. O acesso ao app da Web deve ficar em **Somente eu**, executando como proprietário. Não publique o script para terceiros.
+A versão Sheets é independente da hospedagem Pages. A aba de ID zero contém o acervo. Mantenha o cabeçalho, IDs e colunas. Não faça alterações manuais enquanto o app salva. A exportação JSON inclui a reserva já registrada e os descartes.
 
-Com Node e npm install, use uma cópia atual de estante.json da branch acervo e execute:
+## Implantação
 
-    node test.cjs
-    node build-sheets.mjs ID_DA_PLANILHA estante.json
+Execute npm install, depois node test.cjs e node test-rounds.cjs com um estante.json de teste no formato da migração original. Gere o código com node build-sheets.mjs ID_DA_PLANILHA e cole Margem.gs no projeto privado. Não publique o arquivo gerado. O código do repositório usa a propriedade privada MARGEM_EMAILS com os e-mails autorizados separados por vírgula, em lugar da lista fixa da implantação inicial. Configure antes de atualizar. Implante executando como usuário que acessa, exija login Google e restrinja a edição da planilha às mesmas contas.
 
-Cole Margem.gs no projeto e execute importar_ uma única vez. Confira a contagem e os dados antes de implantar. Gere novamente sem o argumento estante.json para remover o importador e a cópia dos dados antes da implantação. Nunca envie Margem.gs ao repositório.
+## Rodadas
 
-A aba é exclusiva do app. Não altere colunas, IDs ou cabeçalhos. O bloqueio protege operações entre instâncias do app, sem cobrir edições manuais simultâneas. O Pages antigo não sincroniza as alterações da planilha. Exporte JSON no app para fazer uma cópia.
+A fonte pública curadoria.json nesta branch guarda apenas fichas editoriais e ofertas com data e valores em centavos. Preserve os registros existentes e acrescente novos ao fim. O app consulta o catálogo ao sincronizar e inclui uma cópia de segurança embarcada. Ao mover ou dispensar a última sugestão, salva o próximo trio na mesma operação, se há três opções. A quarta sugestão original passa à reserva. O estado Dispensado mantém o título fora das próximas rodadas. Os preços são referências da pesquisa, sem frete. Use os links de comparação para atualizar valores.

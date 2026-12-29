@@ -17,3 +17,18 @@
 .cloudbar{display:flex;gap:20px;align-items:center;justify-content:flex-end;flex-wrap:wrap;margin:22px 0 0}.cloudbar:empty{display:none}.cloudbar button,.local button,dialog a{color:var(--g)}.cloudbar button{font-size:14px}.cloudbar svg{width:16px}.cloudbar~.heading{margin-top:20px}.local,[role=alert]{padding:12px 16px;border-radius:10px;background:#e8eee9}.local button{text-decoration:underline}[role=alert]{color:#852d1d;background:#fff0e9;overflow-wrap:anywhere}.enable{margin-top:25px}dialog form p{font-size:14px}@media(max-width:640px){.cloudbar{justify-content:start;gap:14px}.cloudbar button{font-size:13px;gap:4px}}
 footer a{color:var(--g)}.cloudbar+ .welcome{margin-top:28px}
 .cloudbar span,.send{display:inline-flex;align-items:center;gap:8px;font-size:14px}.cloudbar span,.local a{color:var(--g)}.operation{overflow-wrap:anywhere;font-weight:600}.send{font-weight:600;text-decoration:none;margin:6px 0}.send:hover{color:white}.local{line-height:1.6}.local button{display:inline}
+
+.reader{max-width:min(94vw,630px);max-height:90dvh;overscroll-behavior:contain}
+.feature p,.feature aside,.decision p{line-height:1.62;margin:7px 0 15px;font-size:16px}
+.feature aside,.decision{border-radius:12px;background:#f2f4ef;padding:14px 18px;color:#354a42}
+.feature h3,.reader h3{margin:23px 0 7px;font:600 18px Georgia,serif}
+.feature .fine,.feature small{display:block;color:#5d655f;font-size:13px;margin:7px 0}
+.feature a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:15px;overflow-wrap:anywhere}
+.feature a:hover{text-decoration:underline}
+.feature strong{white-space:nowrap}
+.feature a:first-of-type strong{background:#e4f2e7;border-radius:8px;padding:6px}
+.decision button{padding:7px 16px 7px 0;font-weight:bold;color:var(--g)}
+.reader .remove,.reader .edit{margin:16px 18px 0 0}
+.reader .options{display:flex;flex-wrap:wrap;gap:7px}
+.reader .options button{flex:auto}
+@media(min-width:1151px){.suggestions{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}.suggestions .book{gap:16px;align-items:start}.suggestions .info{flex:1;min-width:0}.suggestions .cover{flex:none;width:31%}.suggestions .title strong{font-size:23px}.suggestions b{font-size:14px}}

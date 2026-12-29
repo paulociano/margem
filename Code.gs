@@ -1,7 +1,12 @@
 const FILE='SHEET_ID_HERE'
 const keys=['t','a','s','n','source','img','id','date']
 const header=['Título','Autor','Situação','Observações','Edição / origem','Capa (URL)','ID','Atualização (ms)']
+function access_(){
+ const user=Session.getActiveUser().getEmail().toLowerCase()
+ if(!(PropertiesService.getScriptProperties().getProperty('MARGEM_EMAILS')||'').toLowerCase().split(',').map(x=>x.trim()).filter(Boolean).includes(user)||Session.getEffectiveUser().getEmail().toLowerCase()!==user)throw Error('Use uma das contas autorizadas da estante.')
+}
 function doGet(){
+ access_()
  return HtmlService.createHtmlOutput(Utilities.ungzip(Utilities.newBlob(Utilities.base64Decode(HTML_),'application/x-gzip')).getDataAsString()).setTitle('Margem · Biblioteca pessoal').addMetaTag('viewport','width=device-width, initial-scale=1')
 }
 function snapshot_(sheet){
@@ -14,7 +19,7 @@ function snapshot_(sheet){
 function check_(books){
  const seen=new Set()
  for(const b of books){
- if(b.id==null||b.id===''||seen.has(String(b.id))||!b.t.trim()||!['Quero ler','Na estante','Lido','Lendo','Abandonei','Sugestão'].includes(b.s)||(b.img&&!/^https:\/\//i.test(b.img)))throw Error('Confira os dados e IDs dos livros.')
+ if(b.id==null||b.id===''||seen.has(String(b.id))||!b.t.trim()||!['Quero ler','Na estante','Lido','Lendo','Abandonei','Sugestão','Reserva','Dispensado'].includes(b.s)||(b.img&&!/^https:\/\//i.test(b.img)))throw Error('Confira os dados e IDs dos livros.')
  seen.add(String(b.id))
  }
 }
@@ -27,6 +32,7 @@ function write_(sheet,books){
  return snapshot_(sheet)
 }
 function estante(version,patch){
+ access_()
  const lock=LockService.getScriptLock()
  lock.waitLock(15000)
  try{

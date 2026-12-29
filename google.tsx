@@ -1,4 +1,6 @@
 'use client'
+import {Feature} from './feature'
+import {card,round,patch,updateCatalog} from './rounds'
 import {useEffect,useState,useRef} from 'react'
 import {Plus,Search,LayoutGrid,List,SlidersHorizontal,X,Check,BookOpen,Bookmark,ChevronDown,Trash2,Pencil,LibraryBig,Compass,Ellipsis,BookCheck} from 'lucide-react'
 import {createRoot} from 'react-dom/client'
@@ -27,12 +29,13 @@ export default function App(){
  const current=useRef<Snapshot>({sha:'',books:[]})
  const pending=useRef(false)
  const [problem,report]=useState(''),[localCount,count]=useState(0)
- function apply(data:Snapshot){current.current=data;set(data.books);init(true);report('')}
+ const [confirming,confirmRemove]=useState(false),[online,connected]=useState(true)
+ function apply(data:Snapshot){current.current=data;set(round(data.books));init(true);report('')}
  async function refresh(){
   if(pending.current)return
   pending.current=true;wait(true)
   try{
-   const data=await sync()
+   const [data,ok]=await Promise.all([sync(),updateCatalog()]);connected(ok)
    apply(data)
   }catch(e){report(reason(e))}
   finally{wait(false);pending.current=false}
@@ -47,8 +50,10 @@ export default function App(){
  if(pending.current)return
  pending.current=true;wait(true);err('')
  try{
- apply(await sync(current.current.sha,changes))
- dialog.current?.close();say('Salvo no Google Sheets')
+ const next=await sync(current.current.sha,patch(current.current.books,changes))
+ const renewed=section===1&&visible.length===1&&changes.some(c=>c.id===visible[0].id&&c.s!=='Sugestão')
+ apply(next);if(renewed){q('');sort('Recentes')}
+ dialog.current?.close();say(renewed&&next.books.some(b=>b.s==='Sugestão')?'Nova rodada disponível':'Salvo no Google Sheets')
  }catch(e){report(reason(e));err(reason(e))}
  finally{pending.current=false;wait(false)}
  }
@@ -81,7 +86,7 @@ export default function App(){
  }
  async function backup(){
   try{
-   const books=current.current.books
+   const books=round(current.current.books)
    if(books.some(b=>b.cover&&!b.img)&&!confirm('O JSON usa apenas links. As capas incorporadas sem endereço não serão exportadas. Continuar?'))return
    const url=URL.createObjectURL(new Blob([serialize(books)],{type:'application/json'}))
    const link=document.createElement('a');link.href=url;link.download='Margem-'+new Date().toISOString().slice(0,10)+'.json';link.click()
@@ -89,7 +94,7 @@ export default function App(){
   }catch{say('Erro ao exportar a estante.')}
  }
  useEffect(()=>{if(msg&&ready){const t=setTimeout(()=>say(''),3200);return()=>clearTimeout(t)}},[msg,ready])
- function open(b:Book,editing=false){err('');choose(b);form(editing);dialog.current?.showModal()}
+ function open(b:Book,editing=false){err('');confirmRemove(false);choose(b);form(editing);dialog.current?.showModal()}
  function change(i:number){go(i);filter(0);q('');more(30);toggle(false)}
  async function save(b:Book,s=b.s){
  if(!ready||busy)return
@@ -98,16 +103,16 @@ export default function App(){
 
  if(!item.t)return err('Informe o título.')
  if(item.img&&!/^https:\/\//i.test(item.img))return err('Use um link de imagem com https.')
- if(all.some(x=>x.id!==item.id&&x.s!=='Removido'&&norm(x.t)===norm(item.t)&&norm(x.a)===norm(item.a))&&!all.some(x=>x.id===item.id&&x.t===item.t))return err('Este título já está na biblioteca.')
+ if(all.some(x=>x.id!==item.id&&!['Removido','Dispensado'].includes(x.s)&&norm(x.t)===norm(item.t)&&norm(x.a)===norm(item.a))&&!all.some(x=>x.id===item.id&&x.t===item.t))return err('Este título já está na biblioteca.')
  err('')
  try{
  prepare([item])
  }catch(e){err(reason(e))}
  }
- const visible=all.filter(b=>b.s!=='Removido'&&(section===1?b.s==='Sugestão':b.s!=='Sugestão'))
+ const visible=all.filter(b=>!['Reserva','Dispensado','Removido'].includes(b.s)&&(section===1?b.s==='Sugestão':b.s!=='Sugestão'))
  const matches=visible.filter(b=>(!tab||b.s===(tab===3?'Lido':tabs[tab]))&&norm(b.t+' '+b.a).includes(norm(query.trim()))).sort((a,b)=>order==='Recentes'?(b.date||0)-(a.date||0):order==='Título'?a.t.localeCompare(b.t,'pt'):a.a.localeCompare(b.a,'pt'))
  const b=chosen
- const add=()=>open({id:crypto.randomUUID(),t:'',a:'',s:section===1?'Sugestão':tab===3?'Lido':tabs[tab]&&tab?tabs[tab]:'Quero ler'},true)
+ const add=()=>open({id:crypto.randomUUID(),t:'',a:'',s:tab===3?'Lido':tabs[tab]&&tab?tabs[tab]:'Quero ler'},true)
  return <>
  <header><div className="wrap bar"><button className="logo" onClick={()=>change(0)}><BookOpen/>Margem</button>
  <nav>{nav.map((name,i)=>{const Icon=[LibraryBig,Compass][i];return <button key={i} className={section===i?'current':''} onClick={()=>change(i)}><Icon/>{name}</button>})}</nav>
@@ -122,7 +127,7 @@ export default function App(){
  {problem&&<p role="alert">{problem}</p>}
  {!ready?<div className="welcome"><LibraryBig/><h2>Minha estante</h2>{busy?<p>Buscando sua estante no Google Sheets…</p>:<button className="primary" onClick={()=>refresh()}>Tentar novamente</button>}</div>:<>
  <div className="heading"><h1>{head[section]}</h1><button className="primary add" onClick={add}><Plus/>Adicionar<span> livro</span></button></div>
- {section===1&&<p className="intro">Edições de livraria escolhidas a partir das suas leituras.</p>}
+ {section===1&&<p className="intro">{visible.length?visible.length+' de 3 sugestões restantes. Mova ou remova todas para abrir o próximo trio.':'A próxima rodada entra quando houver três títulos inéditos.'}{!online&&' Catálogo offline. Usando a seleção salva.'}</p>}
  <div className="tools">{section===0?<div className="tabs">{tabs.map((t,i)=><button className={tab===i?'on':''} key={i} onClick={()=>{filter(i);more(30)}}>{t}{tab===i&&<span>{matches.length}</span>}</button>)}</div>:<span>{matches.length} {matches.length===1?'livro':'livros'}</span>}
  <div className="actions"><label className="search"><Search/><input placeholder="Buscar título ou autor" value={query} onChange={e=>{q(e.target.value);more(30)}}/>{query&&<button aria-label="Limpar" onClick={()=>q('')}><X/></button>}</label>
  <div className="sort"><button className="icon" aria-label="Ordenar" onClick={e=>{e.stopPropagation();toggle(!menu)}}><SlidersHorizontal/></button>{menu&&<div className="menu">{['Recentes','Título','Autor'].map(s=><button key={s} onClick={()=>sort(s)}>{s}{order===s&&<Check/>}</button>)}</div>}</div>
@@ -130,12 +135,12 @@ export default function App(){
  <div className={section===1&&!list?'suggestions':list?'rows':'grid'}>
  {matches.slice(0,limit).map(book=><button key={book.id} className="book" onClick={()=>open(book)}>
  <Cover show={show} b={book}/><div className="info">{section===1&&<small>{book.source||'Curadoria'}</small>}<div className="title"><strong>{book.t}</strong><Ellipsis/></div><div className="author">{book.a||'Autoria não informada'}</div>
- {section===1?<><p>{book.n}</p><b>Ver opções</b></>:<div className={'status '+(book.s==='Lido'?'read':'')}>{book.s==='Lido'?<BookCheck/>:book.s==='Lendo'?<BookOpen/>:<Bookmark/>}{book.s}</div>}</div>
+ {section===1?<><p>{card(book)?.hook||book.n}</p><b>Sinopse, curadoria e preços →</b></>:<div className={'status '+(book.s==='Lido'?'read':'')}>{book.s==='Lido'?<BookCheck/>:book.s==='Lendo'?<BookOpen/>:<Bookmark/>}{book.s}</div>}</div>
  </button>)}</div>
- {ready&&!matches.length&&<div className="empty"><BookOpen/><h2>{query?'Nenhum resultado':section===1?'Sugestões em dia':'Nenhum livro aqui ainda'}</h2>{query?<button onClick={()=>q('')}>Limpar busca</button>:<button onClick={add}>{'Adicionar livro'}</button>}</div>}
+ {ready&&!matches.length&&<div className="empty"><BookOpen/><h2>{query?'Nenhum resultado':section===1?'Aguardando o próximo trio':'Nenhum livro aqui ainda'}</h2>{query?<button onClick={()=>q('')}>Limpar busca</button>:<button onClick={add}>{'Adicionar livro'}</button>}</div>}
  {matches.length>limit&&<button className="more" onClick={()=>more(limit+30)}>Mostrar mais <ChevronDown/></button>}
  <footer>Margem · <a href="https://docs.google.com/spreadsheets/d/SHEET_ID_HERE/edit" target="_blank" rel="noopener noreferrer">Abrir planilha</a></footer></>}</main>
- <dialog ref={dialog} onClick={e=>{if(e.target===dialog.currentTarget)dialog.current?.close()}}><div className="pad">
+ <dialog className={b?.s==='Sugestão'?'reader':''} ref={dialog} onClick={e=>{if(e.target===dialog.currentTarget)dialog.current?.close()}}><div className="pad">
  <button className="close icon" aria-label="Fechar" onClick={()=>dialog.current?.close()}><X/></button>
  {b&&(edit?<form onSubmit={e=>{e.preventDefault();save(b)}}><h2>{all.some(v=>v.id===b.id)?'Editar livro':'Adicionar livro'}</h2>
  {([['t','Título'],['a','Autor ou autora'],['img','Link da capa (https://…)']] as const).map(([k,l])=><label key={k}>{l}<input required={k==='t'} maxLength={k==='img'?2000:180} type={k==='img'?'url':'text'} value={b[k]||''} onChange={e=>choose({...b,[k]:e.target.value})}/></label>)}
@@ -144,9 +149,10 @@ export default function App(){
  <button className="primary" disabled={!ready||busy}>{busy?'Salvando…':'Salvar'}</button>
  {all.some(v=>v.id===b.id)&&<button disabled={busy} className="remove" type="button" onClick={()=>{if(confirm('Remover este livro da biblioteca?'))save(b,'Removido')}}><Trash2/>Remover livro</button>}</form>:<>
  <div className="summary"><Cover show={show} b={b}/><div><small>{b.source||b.s}</small><h2>{b.t}</h2>{b.a}</div></div>
- {b.n&&<p>{b.n}</p>}
+ {b.s==='Sugestão'?<Feature book={b}/>:b.n&&<p>{b.n}</p>}
  <h3>{b.s==='Sugestão'?'Adicionar à minha biblioteca':'Organizar livro'}</h3>
- <div className="options">{(b.s==='Sugestão'?['Quero ler','Lendo','Lido']:states).map(v=><button disabled={busy||!ready} key={v} className={v===b.s?'primary':''} onClick={()=>save(b,v)}>{b.s===v&&<Check/>}{v==='Lido'&&b.s==='Sugestão'?'Já li':v==='Lido'&&b.s!=='Lido'?'Concluir leitura':v}</button>)}</div>
+ <div className="options">{(b.s==='Sugestão'?['Quero ler','Na estante','Lendo','Lido']:states).map(v=><button disabled={busy||!ready} key={v} className={v===b.s?'primary':''} onClick={()=>save(b,v)}>{b.s===v&&<Check/>}{v==='Lido'&&b.s==='Sugestão'?'Já li':v==='Lido'&&b.s!=='Lido'?'Concluir leitura':v}</button>)}</div>
+ {b.s==='Sugestão'&&(confirming?<div className="decision"><p>Retirar esta sugestão das próximas rodadas?</p><button disabled={busy} onClick={()=>save(b,'Removido')}>Sim, remover</button><button onClick={()=>confirmRemove(false)}>Cancelar</button></div>:<button className="remove" disabled={busy} onClick={()=>confirmRemove(true)}><Trash2/>Remover sugestão</button>)}
  <button className="edit" onClick={()=>form(true)}><Pencil/>Editar livro</button></>)}
  {error&&<p role="alert">{error}</p>}</div></dialog>
  {msg&&<div role="status" className="toast">{msg}</div>}

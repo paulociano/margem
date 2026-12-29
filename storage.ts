@@ -6,7 +6,7 @@ export function parseBackup(input:string):Book[]{
  const ids=new Set()
  for(const b of data.books){
   if(!b||!(typeof b.id==='string'||Number.isSafeInteger(b.id))||ids.has(String(b.id))||
-    !['a','t'].every(k=>typeof b[k]==='string')||!b.t.trim()||![...states,'Sugestão'].includes(b.s)||
+    !['a','t'].every(k=>typeof b[k]==='string')||!b.t.trim()||![...states,'Sugestão','Reserva','Dispensado'].includes(b.s)||
     !['n','source','img','cover'].every(k=>b[k]===undefined||typeof b[k]==='string')||
     (b.img&&!/^https:\/\//i.test(b.img))||(b.cover&&!/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(b.cover))) throw Error()
   ids.add(String(b.id))
@@ -31,3 +31,4 @@ export async function read(){
 export function serialize(books:Book[]){
  return JSON.stringify({format:'margem-v1',books:books.map(({id,t,a,s,n,source,img,date})=>({id,t,a,s,n,source,img:img||'',date}))},null,2)
 }
+
