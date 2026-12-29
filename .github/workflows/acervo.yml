@@ -1,0 +1,65 @@
+name: Atualizar a estante
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+jobs:
+  atualizar:
+    if: github.repository == 'paulociano/margem' && github.event.issue.user.id == 45455561 && github.event.sender.id == 45455561 && startsWith(github.event.issue.title, '[Margem] ')
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Conferir e aplicar a alteração do proprietário
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node --input-type=module <<'JS'
+          import {readFileSync} from 'node:fs'
+          const {issue} = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH,'utf8'))
+          const api = async (path,method='GET',body) => {
+            const r = await fetch('https://api.github.com/repos/paulociano/margem/'+path,{
+              method, redirect:'error',
+              headers:{Authorization:'Bearer '+process.env.GH_TOKEN,'Content-Type':'application/json'},
+              body:JSON.stringify(body)
+            })
+            if (!r.ok) throw Error('GitHub '+r.status)
+            return r.json()
+          }
+          const path='contents/estante.json'
+          const thread='issues/'+issue.number
+          try {
+            const text=issue.body.trim().replace(/^~~~json\s*/,'').replace(/\s*~~~$/,'')
+            const {format,sha,changes}=JSON.parse(text)
+            if(format!=='margem-patch-v1'||!Array.isArray(changes)||!changes.length||changes.length>500)throw Error('Formato inválido')
+            const file=await api(path+'?ref=acervo')
+            if(file.sha!==sha)throw Error('Conflito')
+            const data=JSON.parse(Buffer.from(file.content,'base64').toString('utf8'))
+            if(data.format!=='margem-v1')throw Error('Estante inválida')
+            for(const book of changes){
+              const {id,t,a,s,n,source,img,date}=book
+              if(!(Number.isSafeInteger(id)||typeof id==='string'&&id.length>0&&id.length<100))throw Error('ID inválido')
+              const index=data.books.findIndex(x=>String(x.id)===String(id))
+              if(s==='Removido'){
+                if(index===-1)throw Error('Registro ausente')
+                data.books.splice(index,1)
+                continue
+              }
+              if(!['Lido','Lendo','Quero ler','Na estante','Abandonei','Sugestão'].includes(s)||
+                 typeof t!=='string'||!t.trim()||typeof a!=='string'||![n,source,img].every(v=>v==null||typeof v==='string')||
+                 (img&&!/^https:\/\//i.test(img))||(date!=null&&!Number.isSafeInteger(date)))throw Error('Livro inválido')
+              const item={id,t,a,s,n:n??undefined,source:source??undefined,img:img||'',date:date??Date.now()}
+              if(index===-1)data.books.unshift(item)
+              else data.books[index]=item
+            }
+            const encoded=Buffer.from(JSON.stringify(data,null,2))
+            if(encoded.length>995000)throw Error('Estante muito grande')
+            await api(path,'PUT',{sha,branch:'acervo',message:'Atualiza biblioteca do Margem (#'+issue.number+')',content:encoded.toString('base64')})
+          } catch(e){
+            const msg=e.message==='Conflito'?'A estante mudou. Atualize o Margem e refaça a alteração.':'Verifique o acervo e o histórico de execução antes de tentar novamente.'
+            await api(thread+'/comments','POST',{body:'Não foi possível confirmar a atualização. '+msg})
+            throw Error('Atualização não confirmada')
+          }
+          await api(thread,'PATCH',{state:'closed'})
+          JS
